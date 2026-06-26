@@ -1,0 +1,2743 @@
+{
+  "tournament": "2026 FIFA World Cup",
+  "hostCountries": [
+    "USA",
+    "Canada",
+    "Mexico"
+  ],
+  "format": {
+    "teams": 48,
+    "groups": 12,
+    "groupStageMatches": 72,
+    "knockoutMatches": 32,
+    "totalMatches": 104
+  },
+  "groups": {
+    "A": [
+      "Mexico",
+      "South Africa",
+      "South Korea",
+      "Czechia"
+    ],
+    "B": [
+      "Canada",
+      "Bosnia & Herzegovina",
+      "Qatar",
+      "Switzerland"
+    ],
+    "C": [
+      "Brazil",
+      "Morocco",
+      "Haiti",
+      "Scotland"
+    ],
+    "D": [
+      "USA",
+      "Paraguay",
+      "Australia",
+      "Türkiye"
+    ],
+    "E": [
+      "Germany",
+      "Curaçao",
+      "Côte d'Ivoire",
+      "Ecuador"
+    ],
+    "F": [
+      "Netherlands",
+      "Japan",
+      "Sweden",
+      "Tunisia"
+    ],
+    "G": [
+      "Belgium",
+      "Egypt",
+      "Iran",
+      "New Zealand"
+    ],
+    "H": [
+      "Spain",
+      "Cabo Verde",
+      "Saudi Arabia",
+      "Uruguay"
+    ],
+    "I": [
+      "France",
+      "Senegal",
+      "Iraq",
+      "Norway"
+    ],
+    "J": [
+      "Argentina",
+      "Algeria",
+      "Austria",
+      "Jordan"
+    ],
+    "K": [
+      "Portugal",
+      "DR Congo",
+      "Uzbekistan",
+      "Colombia"
+    ],
+    "L": [
+      "England",
+      "Croatia",
+      "Ghana",
+      "Panama"
+    ]
+  },
+  "matches": [
+    {
+      "id": 1,
+      "round": "Group Stage",
+      "group": "A",
+      "date": "2026-06-11",
+      "time": "13:00",
+      "utcOffset": "-06:00",
+      "home": "Mexico",
+      "away": "South Africa",
+      "venue": "Mexico City Stadium",
+      "status": "finished",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "winner": "Mexico",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Julián Quiñones",
+          "minute": 9
+        },
+        {
+          "team": "home",
+          "player": "Raúl Jiménez",
+          "minute": 67
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "round": "Group Stage",
+      "group": "A",
+      "date": "2026-06-11",
+      "time": "20:00",
+      "utcOffset": "-06:00",
+      "home": "South Korea",
+      "away": "Czechia",
+      "venue": "Estadio Guadalajara",
+      "status": "finished",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "winner": "South Korea",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "away",
+          "player": "Ladislav Krejcí",
+          "minute": 59
+        },
+        {
+          "team": "home",
+          "player": "Hwang In-Beom",
+          "minute": 67
+        },
+        {
+          "team": "home",
+          "player": "Oh Hyeon-Gyu",
+          "minute": 80
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "round": "Group Stage",
+      "group": "B",
+      "date": "2026-06-12",
+      "time": "15:00",
+      "utcOffset": "-04:00",
+      "home": "Canada",
+      "away": "Bosnia & Herzegovina",
+      "venue": "Toronto Stadium",
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "winner": null,
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "away",
+          "player": "Jovo Lukić",
+          "minute": 21
+        },
+        {
+          "team": "home",
+          "player": "Cyle Larin",
+          "minute": 78
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "round": "Group Stage",
+      "group": "D",
+      "date": "2026-06-12",
+      "time": "18:00",
+      "utcOffset": "-07:00",
+      "home": "USA",
+      "away": "Paraguay",
+      "venue": "Los Angeles Stadium",
+      "status": "finished",
+      "score": {
+        "home": 4,
+        "away": 1
+      },
+      "winner": "USA",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "away",
+          "player": "Damian Bobadilla",
+          "minute": 7,
+          "type": "own_goal"
+        },
+        {
+          "team": "home",
+          "player": "Folarin Balogun",
+          "minute": 31
+        },
+        {
+          "team": "home",
+          "player": "Folarin Balogun",
+          "minute": "45+5"
+        },
+        {
+          "team": "home",
+          "player": "Giovanni Reyna",
+          "minute": "90+8"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "round": "Group Stage",
+      "group": "C",
+      "date": "2026-06-13",
+      "time": "21:00",
+      "utcOffset": "-04:00",
+      "home": "Haiti",
+      "away": "Scotland",
+      "venue": "Boston Stadium",
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "winner": "Scotland",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "away",
+          "player": "John McGinn",
+          "minute": 28
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "round": "Group Stage",
+      "group": "D",
+      "date": "2026-06-13",
+      "time": "21:00",
+      "utcOffset": "-07:00",
+      "home": "Australia",
+      "away": "Türkiye",
+      "venue": "BC Place Vancouver",
+      "status": "finished",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "winner": "Australia",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Nestory Irankunda",
+          "minute": 27
+        },
+        {
+          "team": "home",
+          "player": "Connor Metcalfe",
+          "minute": 75
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "round": "Group Stage",
+      "group": "C",
+      "date": "2026-06-13",
+      "time": "18:00",
+      "utcOffset": "-04:00",
+      "home": "Brazil",
+      "away": "Morocco",
+      "venue": "New York/NJ Stadium",
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "winner": null,
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Vinícius Júnior",
+          "minute": 32
+        },
+        {
+          "team": "away",
+          "player": "Ismael Saibari",
+          "minute": 21
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "round": "Group Stage",
+      "group": "B",
+      "date": "2026-06-13",
+      "time": "12:00",
+      "utcOffset": "-07:00",
+      "home": "Qatar",
+      "away": "Switzerland",
+      "venue": "San Francisco Stadium",
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "winner": null,
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "away",
+          "player": "Breel Embolo",
+          "minute": 17,
+          "type": "penalty"
+        },
+        {
+          "team": "home",
+          "player": "Boualem Khoukhi",
+          "minute": "90+4"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "round": "Group Stage",
+      "group": "E",
+      "date": "2026-06-14",
+      "time": "19:00",
+      "utcOffset": "-04:00",
+      "home": "Côte d'Ivoire",
+      "away": "Ecuador",
+      "venue": "Philadelphia Stadium",
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "winner": "Côte d'Ivoire",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Amad Diallo",
+          "minute": 90
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "round": "Group Stage",
+      "group": "E",
+      "date": "2026-06-14",
+      "time": "12:00",
+      "utcOffset": "-05:00",
+      "home": "Germany",
+      "away": "Curaçao",
+      "venue": "Houston Stadium",
+      "status": "finished",
+      "score": {
+        "home": 7,
+        "away": 1
+      },
+      "winner": "Germany",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Felix Nmecha",
+          "minute": 6
+        },
+        {
+          "team": "home",
+          "player": "Nico Schlotterbeck",
+          "minute": 38
+        },
+        {
+          "team": "home",
+          "player": "Kai Havertz",
+          "minute": "45+5",
+          "type": "penalty"
+        },
+        {
+          "team": "away",
+          "player": "Livano Comenencia",
+          "minute": 21
+        },
+        {
+          "team": "home",
+          "player": "Jamal Musiala",
+          "minute": 47
+        },
+        {
+          "team": "home",
+          "player": "Nathaniel Brown",
+          "minute": 68
+        },
+        {
+          "team": "home",
+          "player": "Deniz Undav",
+          "minute": 78
+        },
+        {
+          "team": "home",
+          "player": "Kai Havertz",
+          "minute": 88
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "round": "Group Stage",
+      "group": "F",
+      "date": "2026-06-14",
+      "time": "15:00",
+      "utcOffset": "-05:00",
+      "home": "Netherlands",
+      "away": "Japan",
+      "venue": "Dallas Stadium",
+      "status": "finished",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "winner": null,
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Virgil van Dijk",
+          "minute": 51
+        },
+        {
+          "team": "home",
+          "player": "Crysencio Summerville",
+          "minute": 64
+        },
+        {
+          "team": "away",
+          "player": "Keito Nakamura",
+          "minute": 57
+        },
+        {
+          "team": "away",
+          "player": "Daichi Kamada",
+          "minute": 88
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "round": "Group Stage",
+      "group": "F",
+      "date": "2026-06-14",
+      "time": "20:00",
+      "utcOffset": "-06:00",
+      "home": "Sweden",
+      "away": "Tunisia",
+      "venue": "Estadio Monterrey",
+      "status": "finished",
+      "score": {
+        "home": 5,
+        "away": 1
+      },
+      "winner": "Sweden",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Yasin Ayari",
+          "minute": 7
+        },
+        {
+          "team": "home",
+          "player": "Alexander Isak",
+          "minute": 30
+        },
+        {
+          "team": "home",
+          "player": "Viktor Gyökeres",
+          "minute": 59
+        },
+        {
+          "team": "home",
+          "player": "Mattias Svanberg",
+          "minute": 84
+        },
+        {
+          "team": "home",
+          "player": "Yasin Ayari",
+          "minute": "90+6"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "round": "Group Stage",
+      "group": "H",
+      "date": "2026-06-15",
+      "time": "12:00",
+      "utcOffset": "-04:00",
+      "home": "Spain",
+      "away": "Cabo Verde",
+      "venue": "Atlanta Stadium",
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "winner": null,
+      "nextMatchId": null
+    },
+    {
+      "id": 14,
+      "round": "Group Stage",
+      "group": "H",
+      "date": "2026-06-15",
+      "time": "18:00",
+      "utcOffset": "-04:00",
+      "home": "Saudi Arabia",
+      "away": "Uruguay",
+      "venue": "Miami Stadium",
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "winner": null,
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Abdulelah Al-Amri",
+          "minute": 41
+        },
+        {
+          "team": "away",
+          "player": "Maxi Araújo",
+          "minute": 80
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "round": "Group Stage",
+      "group": "G",
+      "date": "2026-06-15",
+      "time": "12:00",
+      "utcOffset": "-07:00",
+      "home": "Belgium",
+      "away": "Egypt",
+      "venue": "Seattle Stadium",
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "winner": null,
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "away",
+          "player": "Emam Ashour",
+          "minute": 19
+        },
+        {
+          "team": "home",
+          "player": "Mohamed Hany",
+          "minute": 66,
+          "type": "own_goal"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "round": "Group Stage",
+      "group": "G",
+      "date": "2026-06-15",
+      "time": "18:00",
+      "utcOffset": "-07:00",
+      "home": "Iran",
+      "away": "New Zealand",
+      "venue": "Los Angeles Stadium",
+      "status": "finished",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "winner": null,
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "away",
+          "player": "Elijah Just",
+          "minute": 7
+        },
+        {
+          "team": "home",
+          "player": "Ramin Rezaeian",
+          "minute": 32
+        },
+        {
+          "team": "away",
+          "player": "Elijah Just",
+          "minute": 54
+        },
+        {
+          "team": "home",
+          "player": "Mohammad Mohebbi",
+          "minute": 64
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "round": "Group Stage",
+      "group": "I",
+      "date": "2026-06-16",
+      "time": "15:00",
+      "utcOffset": "-04:00",
+      "home": "France",
+      "away": "Senegal",
+      "venue": "New York/NJ Stadium",
+      "status": "finished",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "winner": "France",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "France",
+          "minute": null,
+          "type": "multiple"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "round": "Group Stage",
+      "group": "I",
+      "date": "2026-06-16",
+      "time": "18:00",
+      "utcOffset": "-04:00",
+      "home": "Iraq",
+      "away": "Norway",
+      "venue": "Boston Stadium",
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 4
+      },
+      "winner": "Norway",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "away",
+          "player": "Norway",
+          "minute": null,
+          "type": "multiple"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "round": "Group Stage",
+      "group": "J",
+      "date": "2026-06-16",
+      "time": "20:00",
+      "utcOffset": "-05:00",
+      "home": "Argentina",
+      "away": "Algeria",
+      "venue": "Kansas City Stadium",
+      "status": "finished",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "winner": "Argentina",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Lionel Messi",
+          "minute": 17
+        },
+        {
+          "team": "home",
+          "player": "Lionel Messi",
+          "minute": 60
+        },
+        {
+          "team": "home",
+          "player": "Lionel Messi",
+          "minute": 76
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "round": "Group Stage",
+      "group": "J",
+      "date": "2026-06-16",
+      "time": "21:00",
+      "utcOffset": "-07:00",
+      "home": "Austria",
+      "away": "Jordan",
+      "venue": "San Francisco Stadium",
+      "status": "finished",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "winner": "Austria",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Romano Schmid",
+          "minute": 21
+        },
+        {
+          "team": "away",
+          "player": "Yazan Al-Arab",
+          "minute": 76,
+          "type": "own_goal"
+        },
+        {
+          "team": "away",
+          "player": "Ali Olwan",
+          "minute": 50
+        },
+        {
+          "team": "home",
+          "player": "Marko Arnautovic",
+          "minute": "90+12",
+          "type": "penalty"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "round": "Group Stage",
+      "group": "K",
+      "date": "2026-06-17",
+      "time": "12:00",
+      "utcOffset": "-05:00",
+      "home": "Portugal",
+      "away": "DR Congo",
+      "venue": "Houston Stadium",
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "winner": null,
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "João Neves",
+          "minute": 6
+        },
+        {
+          "team": "away",
+          "player": "Yoane Wissa",
+          "minute": "45+5"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "round": "Group Stage",
+      "group": "L",
+      "date": "2026-06-17",
+      "time": "15:00",
+      "utcOffset": "-05:00",
+      "home": "England",
+      "away": "Croatia",
+      "venue": "Dallas Stadium",
+      "status": "finished",
+      "score": {
+        "home": 4,
+        "away": 2
+      },
+      "winner": "England",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Harry Kane",
+          "minute": 12,
+          "type": "penalty"
+        },
+        {
+          "team": "away",
+          "player": "Martin Baturina",
+          "minute": 36
+        },
+        {
+          "team": "home",
+          "player": "Harry Kane",
+          "minute": 42
+        },
+        {
+          "team": "away",
+          "player": "Petar Musa",
+          "minute": "45+5"
+        },
+        {
+          "team": "home",
+          "player": "Jude Bellingham",
+          "minute": 47
+        },
+        {
+          "team": "home",
+          "player": "Marcus Rashford",
+          "minute": 85
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "round": "Group Stage",
+      "group": "L",
+      "date": "2026-06-17",
+      "time": "19:00",
+      "utcOffset": "-04:00",
+      "home": "Ghana",
+      "away": "Panama",
+      "venue": "Toronto Stadium",
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "winner": "Ghana",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Caleb Yirenkyi",
+          "minute": "90+5"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "round": "Group Stage",
+      "group": "K",
+      "date": "2026-06-17",
+      "time": "20:00",
+      "utcOffset": "-06:00",
+      "home": "Uzbekistan",
+      "away": "Colombia",
+      "venue": "Mexico City Stadium",
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "winner": "Colombia",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "away",
+          "player": "Abbosbek Fayzullaev",
+          "minute": 60
+        },
+        {
+          "team": "away",
+          "player": "Daniel Muñoz",
+          "minute": 40
+        },
+        {
+          "team": "away",
+          "player": "Luis Díaz",
+          "minute": 65
+        },
+        {
+          "team": "away",
+          "player": "Jáminton Campaz",
+          "minute": "90+9"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "round": "Group Stage",
+      "group": "A",
+      "date": "2026-06-18",
+      "time": "12:00",
+      "utcOffset": "-04:00",
+      "home": "Czechia",
+      "away": "South Africa",
+      "venue": "Atlanta Stadium",
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "winner": null,
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Michal Sadílek",
+          "minute": 6
+        },
+        {
+          "team": "away",
+          "player": "Teboho Mokoena",
+          "minute": 83,
+          "type": "penalty"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "round": "Group Stage",
+      "group": "B",
+      "date": "2026-06-18",
+      "time": "12:00",
+      "utcOffset": "-07:00",
+      "home": "Switzerland",
+      "away": "Bosnia & Herzegovina",
+      "venue": "Los Angeles Stadium",
+      "status": "finished",
+      "score": {
+        "home": 4,
+        "away": 1
+      },
+      "winner": "Switzerland",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Switzerland",
+          "minute": null,
+          "type": "multiple"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "round": "Group Stage",
+      "group": "B",
+      "date": "2026-06-18",
+      "time": "15:00",
+      "utcOffset": "-07:00",
+      "home": "Canada",
+      "away": "Qatar",
+      "venue": "BC Place Vancouver",
+      "status": "finished",
+      "score": {
+        "home": 6,
+        "away": 0
+      },
+      "winner": "Canada",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Canada",
+          "minute": null,
+          "type": "multiple"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "round": "Group Stage",
+      "group": "A",
+      "date": "2026-06-18",
+      "time": "19:00",
+      "utcOffset": "-06:00",
+      "home": "Mexico",
+      "away": "South Korea",
+      "venue": "Estadio Guadalajara",
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "winner": "Mexico",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Mexico",
+          "minute": null,
+          "type": "unspecified"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "round": "Group Stage",
+      "group": "C",
+      "date": "2026-06-19",
+      "time": "20:30",
+      "utcOffset": "-04:00",
+      "home": "Brazil",
+      "away": "Haiti",
+      "venue": "Philadelphia Stadium",
+      "status": "finished",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "winner": "Brazil",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Brazil",
+          "minute": null,
+          "type": "multiple"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "round": "Group Stage",
+      "group": "C",
+      "date": "2026-06-19",
+      "time": "18:00",
+      "utcOffset": "-04:00",
+      "home": "Scotland",
+      "away": "Morocco",
+      "venue": "Boston Stadium",
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "winner": "Morocco",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "away",
+          "player": "Morocco",
+          "minute": null,
+          "type": "unspecified"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "round": "Group Stage",
+      "group": "D",
+      "date": "2026-06-19",
+      "time": "12:00",
+      "utcOffset": "-07:00",
+      "home": "USA",
+      "away": "Australia",
+      "venue": "Seattle Stadium",
+      "status": "finished",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "winner": "USA",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "USA",
+          "minute": null,
+          "type": "multiple"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "round": "Group Stage",
+      "group": "D",
+      "date": "2026-06-19",
+      "time": "20:00",
+      "utcOffset": "-07:00",
+      "home": "Türkiye",
+      "away": "Paraguay",
+      "venue": "San Francisco Stadium",
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "winner": "Paraguay",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "away",
+          "player": "Paraguay",
+          "minute": null,
+          "type": "unspecified"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "round": "Group Stage",
+      "group": "E",
+      "date": "2026-06-20",
+      "time": "16:00",
+      "utcOffset": "-04:00",
+      "home": "Germany",
+      "away": "Côte d'Ivoire",
+      "venue": "Toronto Stadium",
+      "status": "finished",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "winner": "Germany",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "away",
+          "player": "Franck Kessié",
+          "minute": 30
+        },
+        {
+          "team": "home",
+          "player": "Deniz Undav",
+          "minute": 68
+        },
+        {
+          "team": "home",
+          "player": "Deniz Undav",
+          "minute": "90+4"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "round": "Group Stage",
+      "group": "E",
+      "date": "2026-06-20",
+      "time": "19:00",
+      "utcOffset": "-05:00",
+      "home": "Ecuador",
+      "away": "Curaçao",
+      "venue": "Kansas City Stadium",
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "winner": null,
+      "nextMatchId": null
+    },
+    {
+      "id": 35,
+      "round": "Group Stage",
+      "group": "F",
+      "date": "2026-06-20",
+      "time": "12:00",
+      "utcOffset": "-05:00",
+      "home": "Netherlands",
+      "away": "Sweden",
+      "venue": "Houston Stadium",
+      "status": "finished",
+      "score": {
+        "home": 5,
+        "away": 1
+      },
+      "winner": "Netherlands",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Brian Brobbey",
+          "minute": 5
+        },
+        {
+          "team": "home",
+          "player": "Brian Brobbey",
+          "minute": 17
+        },
+        {
+          "team": "home",
+          "player": "Cody Gakpo",
+          "minute": 47
+        },
+        {
+          "team": "home",
+          "player": "Cody Gakpo",
+          "minute": 54
+        },
+        {
+          "team": "home",
+          "player": "Crysencio Summerville",
+          "minute": 89
+        },
+        {
+          "team": "away",
+          "player": "Anthony Elanga",
+          "minute": 59
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "round": "Group Stage",
+      "group": "F",
+      "date": "2026-06-20",
+      "time": "22:00",
+      "utcOffset": "-06:00",
+      "home": "Tunisia",
+      "away": "Japan",
+      "venue": "Estadio Monterrey",
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 4
+      },
+      "winner": "Japan",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "away",
+          "player": "Daichi Kamada",
+          "minute": 4
+        },
+        {
+          "team": "away",
+          "player": "Ayase Ueda",
+          "minute": 31
+        },
+        {
+          "team": "away",
+          "player": "Junya Ito",
+          "minute": 69
+        },
+        {
+          "team": "away",
+          "player": "Ayase Ueda",
+          "minute": 83
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "round": "Group Stage",
+      "group": "G",
+      "date": "2026-06-21",
+      "time": "12:00",
+      "utcOffset": "-07:00",
+      "home": "Belgium",
+      "away": "Iran",
+      "venue": "Los Angeles Stadium",
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "winner": null,
+      "nextMatchId": null
+    },
+    {
+      "id": 38,
+      "round": "Group Stage",
+      "group": "G",
+      "date": "2026-06-21",
+      "time": "18:00",
+      "utcOffset": "-07:00",
+      "home": "New Zealand",
+      "away": "Egypt",
+      "venue": "BC Place Vancouver",
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "winner": "Egypt",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Finn Surman",
+          "minute": 15
+        },
+        {
+          "team": "away",
+          "player": "Mostafa Zico",
+          "minute": 58
+        },
+        {
+          "team": "away",
+          "player": "Mohamed Salah",
+          "minute": 67
+        },
+        {
+          "team": "away",
+          "player": "Trézéguet",
+          "minute": 82
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "round": "Group Stage",
+      "group": "H",
+      "date": "2026-06-21",
+      "time": "12:00",
+      "utcOffset": "-04:00",
+      "home": "Spain",
+      "away": "Saudi Arabia",
+      "venue": "Atlanta Stadium",
+      "status": "finished",
+      "score": {
+        "home": 4,
+        "away": 0
+      },
+      "winner": "Spain",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Lamine Yamal",
+          "minute": 10
+        },
+        {
+          "team": "home",
+          "player": "Mikel Oyarzabal",
+          "minute": 21
+        },
+        {
+          "team": "home",
+          "player": "Mikel Oyarzabal",
+          "minute": 24
+        },
+        {
+          "team": "away",
+          "player": "Hassan Al-Tambakti",
+          "minute": 49,
+          "type": "own_goal"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "round": "Group Stage",
+      "group": "H",
+      "date": "2026-06-21",
+      "time": "18:00",
+      "utcOffset": "-04:00",
+      "home": "Uruguay",
+      "away": "Cabo Verde",
+      "venue": "Miami Stadium",
+      "status": "finished",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "winner": null,
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "away",
+          "player": "Kevin Pina",
+          "minute": 21
+        },
+        {
+          "team": "home",
+          "player": "Maxi Araújo",
+          "minute": 44
+        },
+        {
+          "team": "home",
+          "player": "Agustín Cano",
+          "minute": "45+6"
+        },
+        {
+          "team": "away",
+          "player": "Hélio Varela",
+          "minute": 61
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "round": "Group Stage",
+      "group": "I",
+      "date": "2026-06-22",
+      "time": "20:00",
+      "utcOffset": "-04:00",
+      "home": "Norway",
+      "away": "Senegal",
+      "venue": "New York/NJ Stadium",
+      "status": "finished",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "winner": "Norway",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Marcus Holmgren Pedersen",
+          "minute": 43
+        },
+        {
+          "team": "home",
+          "player": "Erling Haaland",
+          "minute": 48
+        },
+        {
+          "team": "away",
+          "player": "Ismaïla Sarr",
+          "minute": 53
+        },
+        {
+          "team": "home",
+          "player": "Erling Haaland",
+          "minute": 58
+        },
+        {
+          "team": "away",
+          "player": "Ismaïla Sarr",
+          "minute": "90+3"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "round": "Group Stage",
+      "group": "I",
+      "date": "2026-06-22",
+      "time": "17:00",
+      "utcOffset": "-04:00",
+      "home": "France",
+      "away": "Iraq",
+      "venue": "Philadelphia Stadium",
+      "status": "finished",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "winner": "France",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Kylian Mbappé",
+          "minute": 14
+        },
+        {
+          "team": "home",
+          "player": "Kylian Mbappé",
+          "minute": 54
+        },
+        {
+          "team": "home",
+          "player": "Ousmane Dembélé",
+          "minute": 66
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "round": "Group Stage",
+      "group": "J",
+      "date": "2026-06-22",
+      "time": "12:00",
+      "utcOffset": "-05:00",
+      "home": "Argentina",
+      "away": "Austria",
+      "venue": "Dallas Stadium",
+      "status": "finished",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "winner": "Argentina",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Lionel Messi",
+          "minute": 38
+        },
+        {
+          "team": "home",
+          "player": "Lionel Messi",
+          "minute": "90+5"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "round": "Group Stage",
+      "group": "J",
+      "date": "2026-06-22",
+      "time": "20:00",
+      "utcOffset": "-07:00",
+      "home": "Jordan",
+      "away": "Algeria",
+      "venue": "San Francisco Stadium",
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "winner": "Algeria",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Nizar Al-Rashdan",
+          "minute": 36
+        },
+        {
+          "team": "away",
+          "player": "Nadhir Benbouali",
+          "minute": 69
+        },
+        {
+          "team": "away",
+          "player": "Amine Gouiri",
+          "minute": 82
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "round": "Group Stage",
+      "group": "K",
+      "date": "2026-06-23",
+      "time": "12:00",
+      "utcOffset": "-05:00",
+      "home": "Portugal",
+      "away": "Uzbekistan",
+      "venue": "Houston Stadium",
+      "status": "finished",
+      "score": {
+        "home": 5,
+        "away": 0
+      },
+      "winner": "Portugal",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Cristiano Ronaldo",
+          "minute": 6
+        },
+        {
+          "team": "home",
+          "player": "Nuno Mendes",
+          "minute": 17
+        },
+        {
+          "team": "home",
+          "player": "Cristiano Ronaldo",
+          "minute": 39
+        },
+        {
+          "team": "away",
+          "player": "Abduvohid Nematov",
+          "minute": 60,
+          "type": "own_goal"
+        },
+        {
+          "team": "home",
+          "player": "Rafael Leão",
+          "minute": 87
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "round": "Group Stage",
+      "group": "K",
+      "date": "2026-06-23",
+      "time": "20:00",
+      "utcOffset": "-06:00",
+      "home": "Colombia",
+      "away": "DR Congo",
+      "venue": "Estadio Guadalajara",
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "winner": "Colombia",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Daniel Muñoz",
+          "minute": 76
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "round": "Group Stage",
+      "group": "L",
+      "date": "2026-06-23",
+      "time": "16:00",
+      "utcOffset": "-04:00",
+      "home": "England",
+      "away": "Ghana",
+      "venue": "Boston Stadium",
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "winner": null,
+      "nextMatchId": null
+    },
+    {
+      "id": 48,
+      "round": "Group Stage",
+      "group": "L",
+      "date": "2026-06-23",
+      "time": "19:00",
+      "utcOffset": "-04:00",
+      "home": "Panama",
+      "away": "Croatia",
+      "venue": "Toronto Stadium",
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "winner": "Croatia",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "away",
+          "player": "Ante Budimir",
+          "minute": 54
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "round": "Group Stage",
+      "group": "B",
+      "date": "2026-06-24",
+      "time": "12:00",
+      "utcOffset": "-07:00",
+      "home": "Switzerland",
+      "away": "Canada",
+      "venue": "BC Place Vancouver",
+      "status": "finished",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "winner": "Switzerland",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Rubén Vargas",
+          "minute": 46
+        },
+        {
+          "team": "home",
+          "player": "Johan Manzambi",
+          "minute": 57
+        },
+        {
+          "team": "away",
+          "player": "Promise David",
+          "minute": 76
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "round": "Group Stage",
+      "group": "B",
+      "date": "2026-06-24",
+      "time": "12:00",
+      "utcOffset": "-07:00",
+      "home": "Bosnia & Herzegovina",
+      "away": "Qatar",
+      "venue": "Seattle Stadium",
+      "status": "finished",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "winner": "Bosnia & Herzegovina",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Kerim Alajbegovic",
+          "minute": 29
+        },
+        {
+          "team": "away",
+          "player": "Mahmoud Abunada",
+          "minute": 34,
+          "type": "own_goal"
+        },
+        {
+          "team": "away",
+          "player": "Hassan Al-Haydos",
+          "minute": 42
+        },
+        {
+          "team": "home",
+          "player": "Ermin Mahmic",
+          "minute": 80
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "round": "Group Stage",
+      "group": "C",
+      "date": "2026-06-24",
+      "time": "18:00",
+      "utcOffset": "-04:00",
+      "home": "Scotland",
+      "away": "Brazil",
+      "venue": "Miami Stadium",
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "winner": "Brazil",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "away",
+          "player": "Vinícius Júnior",
+          "minute": 7
+        },
+        {
+          "team": "away",
+          "player": "Vinícius Júnior",
+          "minute": "45+3"
+        },
+        {
+          "team": "away",
+          "player": "Matheus Cunha",
+          "minute": 60
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "round": "Group Stage",
+      "group": "C",
+      "date": "2026-06-24",
+      "time": "18:00",
+      "utcOffset": "-04:00",
+      "home": "Morocco",
+      "away": "Haiti",
+      "venue": "Atlanta Stadium",
+      "status": "finished",
+      "score": {
+        "home": 4,
+        "away": 2
+      },
+      "winner": "Morocco",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Yassine Bounou",
+          "minute": 10,
+          "type": "own_goal"
+        },
+        {
+          "team": "home",
+          "player": "Achraf Hakimi",
+          "minute": 39
+        },
+        {
+          "team": "home",
+          "player": "Ismael Saibari",
+          "minute": "45+1"
+        },
+        {
+          "team": "away",
+          "player": "Wilson Isidor",
+          "minute": 43
+        },
+        {
+          "team": "home",
+          "player": "Soufiane Rahimi",
+          "minute": 78
+        },
+        {
+          "team": "home",
+          "player": "Gessime Yassine",
+          "minute": 89
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "round": "Group Stage",
+      "group": "A",
+      "date": "2026-06-24",
+      "time": "19:00",
+      "utcOffset": "-06:00",
+      "home": "Czechia",
+      "away": "Mexico",
+      "venue": "Mexico City Stadium",
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "winner": "Mexico",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "away",
+          "player": "Mateo Chávez",
+          "minute": 55
+        },
+        {
+          "team": "away",
+          "player": "Julián Quiñones",
+          "minute": 61
+        },
+        {
+          "team": "away",
+          "player": "Álvaro Fidalgo",
+          "minute": "90+4"
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "round": "Group Stage",
+      "group": "A",
+      "date": "2026-06-24",
+      "time": "19:00",
+      "utcOffset": "-06:00",
+      "home": "South Africa",
+      "away": "South Korea",
+      "venue": "Estadio Monterrey",
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "winner": "South Africa",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Thapelo Maseko",
+          "minute": 63
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "round": "Group Stage",
+      "group": "E",
+      "date": "2026-06-25",
+      "time": "16:00",
+      "utcOffset": "-04:00",
+      "home": "Curaçao",
+      "away": "Côte d'Ivoire",
+      "venue": "Philadelphia Stadium",
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "winner": "Côte d'Ivoire",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "away",
+          "player": "Nicolas Pépé",
+          "minute": 7
+        },
+        {
+          "team": "away",
+          "player": "Nicolas Pépé",
+          "minute": 64
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "round": "Group Stage",
+      "group": "E",
+      "date": "2026-06-25",
+      "time": "16:00",
+      "utcOffset": "-04:00",
+      "home": "Ecuador",
+      "away": "Germany",
+      "venue": "New York/NJ Stadium",
+      "status": "finished",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "winner": "Ecuador",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Nilson Angulo",
+          "minute": 9
+        },
+        {
+          "team": "away",
+          "player": "Leroy Sané",
+          "minute": 2
+        },
+        {
+          "team": "home",
+          "player": "Gonzalo Plata",
+          "minute": 77
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "round": "Group Stage",
+      "group": "F",
+      "date": "2026-06-25",
+      "time": "18:00",
+      "utcOffset": "-05:00",
+      "home": "Japan",
+      "away": "Sweden",
+      "venue": "Dallas Stadium",
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "winner": null,
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Daizen Maeda",
+          "minute": 56
+        },
+        {
+          "team": "away",
+          "player": "Anthony Elanga",
+          "minute": 62
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "round": "Group Stage",
+      "group": "F",
+      "date": "2026-06-25",
+      "time": "18:00",
+      "utcOffset": "-05:00",
+      "home": "Tunisia",
+      "away": "Netherlands",
+      "venue": "Kansas City Stadium",
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "winner": "Netherlands",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Ellyes Skhiri",
+          "minute": 3,
+          "type": "own_goal"
+        },
+        {
+          "team": "away",
+          "player": "Brian Brobbey",
+          "minute": 7
+        },
+        {
+          "team": "home",
+          "player": "Hazem Mastouri",
+          "minute": 54
+        },
+        {
+          "team": "away",
+          "player": "Jan Paul van Hecke",
+          "minute": 62
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "round": "Group Stage",
+      "group": "D",
+      "date": "2026-06-25",
+      "time": "19:00",
+      "utcOffset": "-07:00",
+      "home": "Türkiye",
+      "away": "USA",
+      "venue": "Los Angeles Stadium",
+      "status": "finished",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "winner": "Türkiye",
+      "nextMatchId": null,
+      "scorers": [
+        {
+          "team": "away",
+          "player": "Auston Trusty",
+          "minute": 3
+        },
+        {
+          "team": "home",
+          "player": "Arda Güler",
+          "minute": 10
+        },
+        {
+          "team": "home",
+          "player": "Baris Alper Yilmaz",
+          "minute": 31
+        },
+        {
+          "team": "away",
+          "player": "Sebastian Berhalter",
+          "minute": 49
+        },
+        {
+          "team": "home",
+          "player": "Kaan Ayhan",
+          "minute": "90+8"
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "round": "Group Stage",
+      "group": "D",
+      "date": "2026-06-25",
+      "time": "19:00",
+      "utcOffset": "-07:00",
+      "home": "Paraguay",
+      "away": "Australia",
+      "venue": "San Francisco Stadium",
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "winner": null,
+      "nextMatchId": null
+    },
+    {
+      "id": 61,
+      "round": "Group Stage",
+      "group": "I",
+      "date": "2026-06-26",
+      "time": "15:00",
+      "utcOffset": "-04:00",
+      "home": "Norway",
+      "away": "France",
+      "venue": "Boston Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": null
+    },
+    {
+      "id": 62,
+      "round": "Group Stage",
+      "group": "I",
+      "date": "2026-06-26",
+      "time": "15:00",
+      "utcOffset": "-04:00",
+      "home": "Senegal",
+      "away": "Iraq",
+      "venue": "Toronto Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": null
+    },
+    {
+      "id": 63,
+      "round": "Group Stage",
+      "group": "H",
+      "date": "2026-06-26",
+      "time": "20:00",
+      "utcOffset": "-06:00",
+      "home": "Uruguay",
+      "away": "Spain",
+      "venue": "Estadio Guadalajara",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": null
+    },
+    {
+      "id": 64,
+      "round": "Group Stage",
+      "group": "H",
+      "date": "2026-06-26",
+      "time": "20:00",
+      "utcOffset": "-05:00",
+      "home": "Cabo Verde",
+      "away": "Saudi Arabia",
+      "venue": "Houston Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": null
+    },
+    {
+      "id": 65,
+      "round": "Group Stage",
+      "group": "G",
+      "date": "2026-06-26",
+      "time": "20:00",
+      "utcOffset": "-07:00",
+      "home": "Egypt",
+      "away": "Iran",
+      "venue": "Seattle Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": null
+    },
+    {
+      "id": 66,
+      "round": "Group Stage",
+      "group": "G",
+      "date": "2026-06-26",
+      "time": "20:00",
+      "utcOffset": "-07:00",
+      "home": "New Zealand",
+      "away": "Belgium",
+      "venue": "BC Place Vancouver",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": null
+    },
+    {
+      "id": 67,
+      "round": "Group Stage",
+      "group": "L",
+      "date": "2026-06-27",
+      "time": "17:00",
+      "utcOffset": "-04:00",
+      "home": "Panama",
+      "away": "England",
+      "venue": "New York/NJ Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": null
+    },
+    {
+      "id": 68,
+      "round": "Group Stage",
+      "group": "L",
+      "date": "2026-06-27",
+      "time": "17:00",
+      "utcOffset": "-04:00",
+      "home": "Croatia",
+      "away": "Ghana",
+      "venue": "Philadelphia Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": null
+    },
+    {
+      "id": 69,
+      "round": "Group Stage",
+      "group": "K",
+      "date": "2026-06-27",
+      "time": "19:30",
+      "utcOffset": "-04:00",
+      "home": "Colombia",
+      "away": "Portugal",
+      "venue": "Miami Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": null
+    },
+    {
+      "id": 70,
+      "round": "Group Stage",
+      "group": "K",
+      "date": "2026-06-27",
+      "time": "19:30",
+      "utcOffset": "-04:00",
+      "home": "DR Congo",
+      "away": "Uzbekistan",
+      "venue": "Atlanta Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": null
+    },
+    {
+      "id": 71,
+      "round": "Group Stage",
+      "group": "J",
+      "date": "2026-06-27",
+      "time": "21:00",
+      "utcOffset": "-05:00",
+      "home": "Jordan",
+      "away": "Argentina",
+      "venue": "Dallas Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": null
+    },
+    {
+      "id": 72,
+      "round": "Group Stage",
+      "group": "J",
+      "date": "2026-06-27",
+      "time": "21:00",
+      "utcOffset": "-05:00",
+      "home": "Algeria",
+      "away": "Austria",
+      "venue": "Kansas City Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": null
+    },
+    {
+      "id": 73,
+      "round": "Round of 32",
+      "group": null,
+      "date": "2026-06-28",
+      "time": "21:00",
+      "utcOffset": "-07:00",
+      "home": "Group A Runner-up",
+      "away": "Group B Runner-up",
+      "venue": "Los Angeles Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 90
+    },
+    {
+      "id": 74,
+      "round": "Round of 32",
+      "group": null,
+      "date": "2026-06-29",
+      "time": "22:30",
+      "utcOffset": "-04:00",
+      "home": "Group E Winner",
+      "away": "Best 3rd (Various)",
+      "venue": "Boston Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 90
+    },
+    {
+      "id": 75,
+      "round": "Round of 32",
+      "group": null,
+      "date": "2026-06-29",
+      "time": "19:00",
+      "utcOffset": "-06:00",
+      "home": "Group F Winner",
+      "away": "Group C Runner-up",
+      "venue": "Estadio Monterrey",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 91
+    },
+    {
+      "id": 76,
+      "round": "Round of 32",
+      "group": null,
+      "date": "2026-06-29",
+      "time": "19:00",
+      "utcOffset": "-05:00",
+      "home": "Group C Winner",
+      "away": "Group F Runner-up",
+      "venue": "Houston Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 94
+    },
+    {
+      "id": 77,
+      "round": "Round of 32",
+      "group": null,
+      "date": "2026-06-30",
+      "time": "14:00",
+      "utcOffset": "-04:00",
+      "home": "Group I Winner",
+      "away": "Best 3rd (C/D/F/G/H)",
+      "venue": "New York/NJ Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 89
+    },
+    {
+      "id": 78,
+      "round": "Round of 32",
+      "group": null,
+      "date": "2026-06-30",
+      "time": "10:00",
+      "utcOffset": "-05:00",
+      "home": "Group E Runner-up",
+      "away": "Group I Runner-up",
+      "venue": "Dallas Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 94
+    },
+    {
+      "id": 79,
+      "round": "Round of 32",
+      "group": null,
+      "date": "2026-06-30",
+      "time": "18:00",
+      "utcOffset": "-06:00",
+      "home": "Group A Winner",
+      "away": "Best 3rd (C/E/F/H/I)",
+      "venue": "Mexico City Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 93
+    },
+    {
+      "id": 80,
+      "round": "Round of 32",
+      "group": null,
+      "date": "2026-07-01",
+      "time": "09:00",
+      "utcOffset": "-04:00",
+      "home": "Group L Winner",
+      "away": "Best 3rd (E/H/I/J/K)",
+      "venue": "Atlanta Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 93
+    },
+    {
+      "id": 81,
+      "round": "Round of 32",
+      "group": null,
+      "date": "2026-07-01",
+      "time": "17:00",
+      "utcOffset": "-07:00",
+      "home": "Group D Winner",
+      "away": "Best 3rd (B/E/F/I/J)",
+      "venue": "San Francisco Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 92
+    },
+    {
+      "id": 82,
+      "round": "Round of 32",
+      "group": null,
+      "date": "2026-07-01",
+      "time": "13:00",
+      "utcOffset": "-07:00",
+      "home": "Group G Winner",
+      "away": "Best 3rd (A/E/H/I/J)",
+      "venue": "Seattle Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 92
+    },
+    {
+      "id": 83,
+      "round": "Round of 32",
+      "group": null,
+      "date": "2026-07-02",
+      "time": "16:00",
+      "utcOffset": "-04:00",
+      "home": "Group K Runner-up",
+      "away": "Group L Runner-up",
+      "venue": "Toronto Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 89
+    },
+    {
+      "id": 84,
+      "round": "Round of 32",
+      "group": null,
+      "date": "2026-07-02",
+      "time": "12:00",
+      "utcOffset": "-07:00",
+      "home": "Group H Winner",
+      "away": "Group J Runner-up",
+      "venue": "Los Angeles Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 91
+    },
+    {
+      "id": 85,
+      "round": "Round of 32",
+      "group": null,
+      "date": "2026-07-02",
+      "time": "20:00",
+      "utcOffset": "-07:00",
+      "home": "Group B Winner",
+      "away": "Best 3rd (E/F/G/I/J)",
+      "venue": "BC Place Vancouver",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 96
+    },
+    {
+      "id": 86,
+      "round": "Round of 32",
+      "group": null,
+      "date": "2026-07-03",
+      "time": "15:00",
+      "utcOffset": "-04:00",
+      "home": "Group J Winner",
+      "away": "Group H Runner-up",
+      "venue": "Miami Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 96
+    },
+    {
+      "id": 87,
+      "round": "Round of 32",
+      "group": null,
+      "date": "2026-07-03",
+      "time": "18:30",
+      "utcOffset": "-05:00",
+      "home": "Group K Winner",
+      "away": "Best 3rd (D/E/I/J/L)",
+      "venue": "Kansas City Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 95
+    },
+    {
+      "id": 88,
+      "round": "Round of 32",
+      "group": null,
+      "date": "2026-07-03",
+      "time": "11:00",
+      "utcOffset": "-05:00",
+      "home": "Group D Runner-up",
+      "away": "Group G Runner-up",
+      "venue": "Dallas Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 95
+    },
+    {
+      "id": 89,
+      "round": "Round of 16",
+      "group": null,
+      "date": "2026-07-04",
+      "time": "17:00",
+      "utcOffset": "-04:00",
+      "home": "Winner 77",
+      "away": "Winner 83",
+      "venue": "Philadelphia Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 97
+    },
+    {
+      "id": 90,
+      "round": "Round of 16",
+      "group": null,
+      "date": "2026-07-04",
+      "time": "12:00",
+      "utcOffset": "-05:00",
+      "home": "Winner 74",
+      "away": "Winner 73",
+      "venue": "Houston Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 97
+    },
+    {
+      "id": 91,
+      "round": "Round of 16",
+      "group": null,
+      "date": "2026-07-05",
+      "time": "16:00",
+      "utcOffset": "-04:00",
+      "home": "Winner 75",
+      "away": "Winner 84",
+      "venue": "New York/NJ Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 99
+    },
+    {
+      "id": 92,
+      "round": "Round of 16",
+      "group": null,
+      "date": "2026-07-05",
+      "time": "18:00",
+      "utcOffset": "-06:00",
+      "home": "Winner 81",
+      "away": "Winner 82",
+      "venue": "Mexico City Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 99
+    },
+    {
+      "id": 93,
+      "round": "Round of 16",
+      "group": null,
+      "date": "2026-07-06",
+      "time": "14:00",
+      "utcOffset": "-05:00",
+      "home": "Winner 79",
+      "away": "Winner 80",
+      "venue": "Dallas Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 98
+    },
+    {
+      "id": 94,
+      "round": "Round of 16",
+      "group": null,
+      "date": "2026-07-06",
+      "time": "17:00",
+      "utcOffset": "-07:00",
+      "home": "Winner 76",
+      "away": "Winner 78",
+      "venue": "Seattle Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 98
+    },
+    {
+      "id": 95,
+      "round": "Round of 16",
+      "group": null,
+      "date": "2026-07-07",
+      "time": "12:00",
+      "utcOffset": "-04:00",
+      "home": "Winner 88",
+      "away": "Winner 87",
+      "venue": "Atlanta Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 100
+    },
+    {
+      "id": 96,
+      "round": "Round of 16",
+      "group": null,
+      "date": "2026-07-07",
+      "time": "13:00",
+      "utcOffset": "-07:00",
+      "home": "Winner 86",
+      "away": "Winner 85",
+      "venue": "BC Place Vancouver",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 100
+    },
+    {
+      "id": 97,
+      "round": "Quarter-finals",
+      "group": null,
+      "date": "2026-07-09",
+      "time": "16:00",
+      "utcOffset": "-04:00",
+      "home": "Winner 89",
+      "away": "Winner 90",
+      "venue": "Boston Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 101
+    },
+    {
+      "id": 98,
+      "round": "Quarter-finals",
+      "group": null,
+      "date": "2026-07-10",
+      "time": "12:00",
+      "utcOffset": "-07:00",
+      "home": "Winner 93",
+      "away": "Winner 94",
+      "venue": "Los Angeles Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 101
+    },
+    {
+      "id": 99,
+      "round": "Quarter-finals",
+      "group": null,
+      "date": "2026-07-11",
+      "time": "17:00",
+      "utcOffset": "-04:00",
+      "home": "Winner 91",
+      "away": "Winner 92",
+      "venue": "Miami Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 102
+    },
+    {
+      "id": 100,
+      "round": "Quarter-finals",
+      "group": null,
+      "date": "2026-07-11",
+      "time": "20:00",
+      "utcOffset": "-05:00",
+      "home": "Winner 95",
+      "away": "Winner 96",
+      "venue": "Kansas City Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 102
+    },
+    {
+      "id": 101,
+      "round": "Semi-finals",
+      "group": null,
+      "date": "2026-07-14",
+      "time": "14:00",
+      "utcOffset": "-05:00",
+      "home": "Winner 97",
+      "away": "Winner 98",
+      "venue": "Dallas Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 104
+    },
+    {
+      "id": 102,
+      "round": "Semi-finals",
+      "group": null,
+      "date": "2026-07-15",
+      "time": "15:00",
+      "utcOffset": "-04:00",
+      "home": "Winner 99",
+      "away": "Winner 100",
+      "venue": "Atlanta Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": 104
+    },
+    {
+      "id": 103,
+      "round": "Third Place",
+      "group": null,
+      "date": "2026-07-18",
+      "time": "17:00",
+      "utcOffset": "-04:00",
+      "home": "Loser 101",
+      "away": "Loser 102",
+      "venue": "Miami Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": null
+    },
+    {
+      "id": 104,
+      "round": "Final",
+      "group": null,
+      "date": "2026-07-19",
+      "time": "15:00",
+      "utcOffset": "-04:00",
+      "home": "Winner 101",
+      "away": "Winner 102",
+      "venue": "New York/NJ Stadium",
+      "status": "scheduled",
+      "score": null,
+      "winner": null,
+      "nextMatchId": null
+    }
+  ]
+}

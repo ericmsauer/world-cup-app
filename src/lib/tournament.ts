@@ -1,0 +1,340 @@
+import type { GroupStanding, Match, ResolvedMatch, TeamSlotStatus, TournamentData } from "../types";
+
+const GROUP_WINNER = /^Group ([A-L]) Winner$/;
+const GROUP_RUNNER = /^Group ([A-L]) Runner-up$/;
+const MATCH_WINNER = /^Winner (\d+)$/;
+const MATCH_LOSER = /^Loser (\d+)$/;
+
+function parseUtcOffset(offset: string): number {
+  const sign = offset.startsWith("-") ? -1 : 1;
+  const [hours] = offset.replace("+", "").replace("-", "").split(":");
+  return sign * Number(hours);
+}
+
+export function matchKickoffUtcMs(match: Match): number {
+  const [year, month, day] = match.date.split("-").map(Number);
+  const [hour, minute] = match.time.split(":").map(Number);
+  return Date.UTC(year, month - 1, day, hour - parseUtcOffset(match.utcOffset), minute);
+}
+
+export function localKickoffDateKey(match: Match): string {
+  const kickoff = new Date(matchKickoffUtcMs(match));
+  const year = kickoff.getFullYear();
+  const month = String(kickoff.getMonth() + 1).padStart(2, "0");
+  const day = String(kickoff.getDate()).padStart(2, "0");
+  return `${year}-${month}-${day}`;
+}
+
+export function formatLocalDateKey(dateKey: string): string {
+  const [year, month, day] = dateKey.split("-").map(Number);
+  return new Intl.DateTimeFormat(undefined, {
+    weekday: "short",
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+  }).format(new Date(year, month - 1, day));
+}
+
+export function formatKickoff(match: Match, locale = undefined): string {
+  return new Intl.DateTimeFormat(locale, {
+    weekday: "short",
+    month: "short",
+    day: "numeric",
+    hour: "numeric",
+    minute: "2-digit",
+  }).format(new Date(matchKickoffUtcMs(match)));
+}
+
+export function formatDate(match: Match): string {
+  const [year, month, day] = match.date.split("-").map(Number);
+  return new Intl.DateTimeFormat(undefined, {
+    weekday: "short",
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+  }).format(new Date(year, month - 1, day));
+}
+
+export function computeGroupStandings(
+  groups: Record<string, string[]>,
+  matches: Match[],
+): Record<string, GroupStanding[]> {
+  const standings: Record<string, GroupStanding[]> = {};
+
+  for (const [group, teams] of Object.entries(groups)) {
+    const table = new Map<string, GroupStanding>();
+    for (const team of teams) {
+      table.set(team, {
+        team,
+        played: 0,
+        won: 0,
+        drawn: 0,
+        lost: 0,
+        goalsFor: 0,
+        goalsAgainst: 0,
+        goalDifference: 0,
+        points: 0,
+      });
+    }
+
+    for (const match of matches) {
+      if (match.group !== group || match.status !== "finished" || !match.score) continue;
+      const home = table.get(match.home);
+      const away = table.get(match.away);
+      if (!home || !away) continue;
+
+      home.played += 1;
+      away.played += 1;
+      home.goalsFor += match.score.home;
+      home.goalsAgainst += match.score.away;
+      away.goalsFor += match.score.away;
+      away.goalsAgainst += match.score.home;
+
+      if (match.score.home > match.score.away) {
+        home.won += 1;
+        away.lost += 1;
+        home.points += 3;
+      } else if (match.score.home < match.score.away) {
+        away.won += 1;
+        home.lost += 1;
+        away.points += 3;
+      } else {
+        home.drawn += 1;
+        away.drawn += 1;
+        home.points += 1;
+        away.points += 1;
+      }
+    }
+
+    standings[group] = [...table.values()]
+      .map((row) => ({
+        ...row,
+        goalDifference: row.goalsFor - row.goalsAgainst,
+      }))
+      .sort((a, b) => b.points - a.points || b.goalDifference - a.goalDifference || b.goalsFor - a.goalsFor);
+  }
+
+  return standings;
+}
+
+type ResolvedTeamSlot = {
+  label: string;
+  status: TeamSlotStatus;
+};
+
+function groupIsComplete(group: string, matches: Match[]): boolean {
+  const groupMatches = matches.filter((match) => match.group === group);
+  return groupMatches.length > 0 && groupMatches.every((match) => match.status === "finished");
+}
+
+function resolveTeamSlot(
+  label: string,
+  matchesById: Map<number, Match | ResolvedMatch>,
+  standings: Record<string, GroupStanding[]>,
+  allMatches: Match[],
+): ResolvedTeamSlot {
+  const winnerMatch = label.match(MATCH_WINNER);
+  if (winnerMatch) {
+    const source = matchesById.get(Number(winnerMatch[1]));
+    const resolvedWinner = source && "resolvedWinner" in source ? source.resolvedWinner : source?.winner;
+    return source?.winner
+      ? { label: resolvedWinner ?? source.winner, status: "secured" }
+      : { label, status: "placeholder" };
+  }
+
+  const loserMatch = label.match(MATCH_LOSER);
+  if (loserMatch) {
+    const source = matchesById.get(Number(loserMatch[1]));
+    if (!source?.winner || !source.score) return { label, status: "placeholder" };
+    const resolvedHome = "resolvedHome" in source ? source.resolvedHome : source.home;
+    const resolvedAway = "resolvedAway" in source ? source.resolvedAway : source.away;
+    return {
+      label: source.home === source.winner ? resolvedAway : resolvedHome,
+      status: "secured",
+    };
+  }
+
+  const groupWinner = label.match(GROUP_WINNER);
+  if (groupWinner) {
+    const leader = standings[groupWinner[1]]?.[0]?.team;
+    return leader
+      ? { label: leader, status: groupIsComplete(groupWinner[1], allMatches) ? "secured" : "projected" }
+      : { label, status: "placeholder" };
+  }
+
+  const groupRunner = label.match(GROUP_RUNNER);
+  if (groupRunner) {
+    const runner = standings[groupRunner[1]]?.[1]?.team;
+    return runner
+      ? { label: runner, status: groupIsComplete(groupRunner[1], allMatches) ? "secured" : "projected" }
+      : { label, status: "placeholder" };
+  }
+
+  if (label.startsWith("Best 3rd")) return { label, status: "placeholder" };
+
+  return { label, status: "secured" };
+}
+
+export function resolveMatches(data: TournamentData): ResolvedMatch[] {
+  const matchesById = new Map(data.matches.map((match) => [match.id, match]));
+  const standings = computeGroupStandings(data.groups, data.matches);
+
+  const resolved = data.matches.map((match) => {
+    const home = resolveTeamSlot(match.home, matchesById, standings, data.matches);
+    const away = resolveTeamSlot(match.away, matchesById, standings, data.matches);
+
+    return {
+      ...match,
+      resolvedHome: home.label,
+      resolvedAway: away.label,
+      resolvedWinner: match.winner,
+      resolvedHomeStatus: home.status,
+      resolvedAwayStatus: away.status,
+    };
+  });
+
+  const resolvedById = new Map(resolved.map((match) => [match.id, match]));
+  return resolved.map((match) => {
+    const home = resolveTeamSlot(match.home, resolvedById, standings, data.matches);
+    const away = resolveTeamSlot(match.away, resolvedById, standings, data.matches);
+    const resolvedHome = home.label;
+    const resolvedAway = away.label;
+    const resolvedWinner =
+      match.winner === match.home
+        ? resolvedHome
+        : match.winner === match.away
+          ? resolvedAway
+          : match.winner;
+
+    return {
+      ...match,
+      resolvedHome,
+      resolvedAway,
+      resolvedWinner,
+      resolvedHomeStatus: home.status,
+      resolvedAwayStatus: away.status,
+    };
+  });
+}
+
+export function getFinishedMatches(matches: ResolvedMatch[]): ResolvedMatch[] {
+  return matches.filter((match) => match.status === "finished").sort((a, b) => b.id - a.id);
+}
+
+export function getUpcomingMatches(matches: ResolvedMatch[]): ResolvedMatch[] {
+  return matches
+    .filter((match) => match.status === "scheduled")
+    .sort((a, b) => matchKickoffUtcMs(a) - matchKickoffUtcMs(b) || a.id - b.id);
+}
+
+export function getKnockoutMatches(matches: ResolvedMatch[]): ResolvedMatch[] {
+  return matches.filter((match) => match.id >= 73).sort((a, b) => a.id - b.id);
+}
+
+export function scoreLabel(match: Match): string {
+  if (!match.score) return "—";
+  return `${match.score.home} – ${match.score.away}`;
+}
+
+export const KNOCKOUT_ROUNDS = [
+  "Round of 32",
+  "Round of 16",
+  "Quarter-finals",
+  "Semi-finals",
+  "Third Place",
+  "Final",
+] as const;
+
+export function groupMatchesByRound(matches: ResolvedMatch[]): Record<string, ResolvedMatch[]> {
+  const grouped: Record<string, ResolvedMatch[]> = {};
+  for (const round of KNOCKOUT_ROUNDS) grouped[round] = [];
+  for (const match of matches) {
+    if (match.id >= 73) grouped[match.round]?.push(match);
+  }
+  return grouped;
+}
+
+export function isPlaceholder(name: string): boolean {
+  return (
+    name.startsWith("Group ") ||
+    name.startsWith("Winner ") ||
+    name.startsWith("Loser ") ||
+    name.startsWith("Best 3rd")
+  );
+}
+
+export function teamIsoCode(team: string): string | null {
+  const map: Record<string, string> = {
+    Mexico: "MX",
+    "South Africa": "ZA",
+    "South Korea": "KR",
+    Czechia: "CZ",
+    Canada: "CA",
+    "Bosnia & Herzegovina": "BA",
+    Qatar: "QA",
+    Switzerland: "CH",
+    Brazil: "BR",
+    Morocco: "MA",
+    Haiti: "HT",
+    Scotland: "GB-SCT",
+    USA: "US",
+    Paraguay: "PY",
+    Australia: "AU",
+    Türkiye: "TR",
+    Germany: "DE",
+    Curaçao: "CW",
+    "Côte d'Ivoire": "CI",
+    Ecuador: "EC",
+    Netherlands: "NL",
+    Japan: "JP",
+    Sweden: "SE",
+    Tunisia: "TN",
+    Belgium: "BE",
+    Egypt: "EG",
+    Iran: "IR",
+    "New Zealand": "NZ",
+    Spain: "ES",
+    "Cabo Verde": "CV",
+    "Saudi Arabia": "SA",
+    Uruguay: "UY",
+    France: "FR",
+    Senegal: "SN",
+    Iraq: "IQ",
+    Norway: "NO",
+    Argentina: "AR",
+    Algeria: "DZ",
+    Austria: "AT",
+    Jordan: "JO",
+    Portugal: "PT",
+    "DR Congo": "CD",
+    Uzbekistan: "UZ",
+    Colombia: "CO",
+    England: "GB-ENG",
+    Croatia: "HR",
+    Ghana: "GH",
+    Panama: "PA",
+  };
+  return map[team] ?? null;
+}
+
+const ENGLAND_FLAG = String.fromCodePoint(0x1f3f4, 0xe0067, 0xe0062, 0xe0065, 0xe006e, 0xe0067, 0xe007f);
+const SCOTLAND_FLAG = String.fromCodePoint(0x1f3f4, 0xe0067, 0xe0062, 0xe0073, 0xe0063, 0xe0074, 0xe007f);
+
+/** Explicit overrides; null = no flag shown. */
+const TEAM_FLAGS: Record<string, string | null> = {
+  Canada: null,
+  England: ENGLAND_FLAG,
+  Scotland: SCOTLAND_FLAG,
+};
+
+export function flagEmoji(team: string): string {
+  if (team in TEAM_FLAGS) {
+    return TEAM_FLAGS[team] ?? "";
+  }
+
+  const iso = teamIsoCode(team);
+  if (!iso || iso.includes("-")) return "";
+
+  const code = iso.slice(0, 2).toUpperCase();
+  return String.fromCodePoint(...[...code].map((c) => 127397 + c.charCodeAt(0)));
+}

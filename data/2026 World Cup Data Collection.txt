@@ -1,0 +1,1014 @@
+﻿Comprehensive Data Architecture and Match Schedule Analysis for the 2026 FIFA World Cup
+Executive Summary of Tournament Mechanics
+The 2026 FIFA World Cup, jointly hosted by the United States, Canada, and Mexico, represents a historic paradigm shift in international football logistics and tournament design. The competition has expanded from the traditional 32-team format to a 48-team field, resulting in a dramatic increase in the total match count from 64 to 1041. This expansion introduces a revised tournament architecture comprising 12 groups of four teams (Groups A through L)4.
+The qualification mechanics for the knockout phase have been fundamentally altered. The top two teams from each of the 12 groups will automatically advance, joined by the eight best third-placed teams across all groups3. This structure creates a newly instituted Round of 32, adding an additional knockout tier before the traditional Round of 163. This format mathematically increases the probability of advancement for teams, meaning that securing three points with a neutral or positive goal difference in the group stage is highly likely to guarantee progression. Geographically, the tournament is the most dispersed in history, spread across 16 host cities traversing four primary time zones (Pacific, Mountain, Central, and Eastern)1. Managing kickoff times, travel fatigue, and climatic variations constitutes a major operational challenge for the teams and requires precise timezone mapping for any consumer-facing digital applications or statistical databases2.
+Existing Open-Source Resources and Development Tools
+For developers seeking to build web applications, dashboards, or local websites dedicated to tracking the 2026 FIFA World Cup, several open-source repositories and data feeds eliminate the need to manually scrape or hardcode the 104-match schedule.
+The most prominent data source is the openfootball/worldcup.json repository available on GitHub7. This public-domain dataset provides a comprehensive JSON feed containing historical World Cup data dating back to 1930, alongside the live, structured schedule for 20267. The 2026 JSON array includes nested objects for each match, detailing the round, date, time (standardized to UTC offsets), participating teams, live scores (halftime and full-time), goal scorers with minute markers, group designations, and stadium venues8. Because the feed requires no API keys or authentication, it serves as an ideal backend infrastructure for independent web development9.
+Additionally, developer tools such as the world-cup-2026-readme-widget created by the GitHub user moose25 offer embeddable, self-updating panels for websites and markdown files9. This widget utilizes the openfootball dataset to render real-time match countdowns, group standings, and a complex Round of 32 qualification tracker that mathematically handles the new 48-team format9. The tool generates zero-client JavaScript SVG images, converting kickoff times dynamically to local time zones based on IANA timezone parameters (e.g., America/New_York)9.
+For data scientists and spreadsheet developers, platforms like Kaggle and Hugging Face host downloadable .csv and .jsonl files (e.g., fifa26-schedule.csv and world-cup-2026-tour-match-schedule)10. These datasets are strictly formatted for relational database imports, separating matches into exact dates, locations, and match numbers to aid in visualization and predictive modeling10.
+Venue and Stadium Infrastructure
+The tournament utilizes 16 elite stadiums distributed across the three host nations6. To construct a robust relational database for a web application, the venue data must be isolated and cross-referenced against local time zones to ensure accurate schedule rendering for global audiences. The geographical spread necessitates careful logistical tracking, as teams advancing through the knockout stages may be required to traverse thousands of miles between fixtures.
+Venue Name
+	Alternative / Corporate Name
+	City / Location
+	Country
+	Primary Time Zone
+	Mexico City Stadium
+	Estadio Azteca
+	Mexico City
+	Mexico
+	Central (CST/CDT)
+	Estadio Guadalajara
+	Estadio Akron
+	Zapopan / Guadalajara
+	Mexico
+	Central (CST/CDT)
+	Estadio Monterrey
+	Estadio BBVA
+	Guadalupe / Monterrey
+	Mexico
+	Central (CST/CDT)
+	Toronto Stadium
+	BMO Field
+	Toronto, Ontario
+	Canada
+	Eastern (EST/EDT)
+	BC Place Vancouver
+	BC Place
+	Vancouver, British Columbia
+	Canada
+	Pacific (PST/PDT)
+	New York New Jersey Stadium
+	MetLife Stadium
+	East Rutherford, New Jersey
+	USA
+	Eastern (EST/EDT)
+	Los Angeles Stadium
+	SoFi Stadium
+	Inglewood, California
+	USA
+	Pacific (PST/PDT)
+	Dallas Stadium
+	AT&T Stadium
+	Arlington, Texas
+	USA
+	Central (CST/CDT)
+	Kansas City Stadium
+	GEHA Field at Arrowhead
+	Kansas City, Missouri
+	USA
+	Central (CST/CDT)
+	Houston Stadium
+	NRG Stadium
+	Houston, Texas
+	USA
+	Central (CST/CDT)
+	Atlanta Stadium
+	Mercedes-Benz Stadium
+	Atlanta, Georgia
+	USA
+	Eastern (EST/EDT)
+	Philadelphia Stadium
+	Lincoln Financial Field
+	Philadelphia, Pennsylvania
+	USA
+	Eastern (EST/EDT)
+	Seattle Stadium
+	Lumen Field
+	Seattle, Washington
+	USA
+	Pacific (PST/PDT)
+	San Francisco Bay Area Stadium
+	Levi's Stadium
+	Santa Clara, California
+	USA
+	Pacific (PST/PDT)
+	Boston Stadium
+	Gillette Stadium
+	Foxborough, Massachusetts
+	USA
+	Eastern (EST/EDT)
+	Miami Stadium
+	Hard Rock Stadium
+	Miami Gardens, Florida
+	USA
+	Eastern (EST/EDT)
+	Group Stage Analysis and Comprehensive Schedule (Matches 1–72)
+The group stage operates from June 11 through June 27, 2026, comprising 72 separate fixtures designed to narrow the 48-team field down to 324. The integration of 48 teams has introduced four first-time qualifiers to the global stage, including Jordan, Uzbekistan, Curaçao, and Cabo Verde3. The following structured data captures the complete group stage schedule, tracking past results, goal scorers, and pending fixtures.
+Group A
+Group A is anchored by host nation Mexico, accompanied by South Africa, South Korea, and Czechia4. Mexico capitalized on its home advantage during the tournament opener, establishing an immediate lead in the standings5.
+
+
+Match
+	Date
+	Time
+	Home Team
+	Score
+	Away Team
+	Venue
+	1
+	Jun 11, 2026
+	13:00 UTC-6
+	Mexico
+	2 - 0
+	South Africa
+	Mexico City Stadium8
+	2
+	Jun 11, 2026
+	20:00 UTC-6
+	South Korea
+	2 - 1
+	Czechia
+	Estadio Guadalajara8
+	25
+	Jun 18, 2026
+	12:00 UTC-4
+	Czechia
+	1 - 1
+	South Africa
+	Atlanta Stadium8
+	28
+	Jun 18, 2026
+	19:00 UTC-6
+	Mexico
+	1 - 0
+	South Korea
+	Estadio Guadalajara8
+	53
+	Jun 24, 2026
+	19:00 UTC-6
+	Czechia
+	0 - 3
+	Mexico
+	Mexico City Stadium8
+	54
+	Jun 24, 2026
+	19:00 UTC-6
+	South Africa
+	1 - 0
+	South Korea
+	Estadio Monterrey8
+	Mexico's inaugural 2-0 victory was secured by goals from Julián Quiñones (9') and Raúl Jiménez (67')8. South Korea achieved a dramatic 2-1 victory over Czechia, supported by late goals from Hwang In-Beom (67') and Oh Hyeon-Gyu (80'), overpowering Ladislav Krejcí's 59th-minute strike8. Mexico’s subsequent 1-0 victory against South Korea formalized their top position in Group A, granting them guaranteed passage to the Round of 32 utilizing head-to-head tiebreakers5. Meanwhile, a 1-1 draw between Czechia (Michal Sadílek, 6') and South Africa (Teboho Mokoena, 83' penalty) leaves both teams desperate for points in Matchday 38.
+Group B
+Group B features host nation Canada, Bosnia & Herzegovina, Qatar, and Switzerland4. Canada's geographical advantage has proven highly beneficial, culminating in an aggressively dominant goal differential5.
+
+
+Match
+	Date
+	Time
+	Home Team
+	Score
+	Away Team
+	Venue
+	3
+	Jun 12, 2026
+	15:00 UTC-4
+	Canada
+	1 - 1
+	Bosnia & Herzegovina
+	Toronto Stadium8
+	8
+	Jun 13, 2026
+	12:00 UTC-7
+	Qatar
+	1 - 1
+	Switzerland
+	San Francisco Stadium8
+	26
+	Jun 18, 2026
+	12:00 UTC-7
+	Switzerland
+	4 - 1
+	Bosnia & Herzegovina
+	Los Angeles Stadium8
+	27
+	Jun 18, 2026
+	15:00 UTC-7
+	Canada
+	6 - 0
+	Qatar
+	BC Place Vancouver8
+	49
+	Jun 24, 2026
+	12:00 UTC-7
+	Switzerland
+	2 - 1
+	Canada
+	BC Place Vancouver8
+	50
+	Jun 24, 2026
+	12:00 UTC-7
+	Bosnia & Herzegovina
+	3 - 1
+	Qatar
+	Seattle Stadium8
+	The group opened with consecutive 1-1 draws. Canada’s Cyle Larin (78') equalized an early goal by Bosnia's Jovo Lukić (21'), while Qatar salvaged a point against Switzerland with a 90+4' stoppage-time goal from Boualem Khoukhi, canceling out Breel Embolo's penalty (17')8. The group dynamic shifted drastically on Matchday 2, as Switzerland defeated Bosnia 4-1 and Canada annihilated Qatar 6-08. Canada's staggering +6 goal difference places them atop the group, meaning Switzerland must actively win Match 49 to overtake them for the primary seed5.
+Group C
+Group C is populated by Brazil, Morocco, Haiti, and Scotland4. Early results indicate a strict stratification between the upper and lower echelons of this group.
+
+
+Match
+	Date
+	Time
+	Home Team
+	Score
+	Away Team
+	Venue
+	5
+	Jun 13, 2026
+	21:00 UTC-4
+	Haiti
+	0 - 1
+	Scotland
+	Boston Stadium8
+	7
+	Jun 13, 2026
+	18:00 UTC-4
+	Brazil
+	1 - 1
+	Morocco
+	New York/NJ Stadium8
+	29
+	Jun 19, 2026
+	20:30 UTC-4
+	Brazil
+	3 - 0
+	Haiti
+	Philadelphia Stadium8
+	30
+	Jun 19, 2026
+	18:00 UTC-4
+	Scotland
+	0 - 1
+	Morocco
+	Boston Stadium8
+	51
+	Jun 24, 2026
+	18:00 UTC-4
+	Scotland
+	0 - 3
+	Brazil
+	Miami Stadium8
+	52
+	Jun 24, 2026
+	18:00 UTC-4
+	Morocco
+	4 - 2
+	Haiti
+	Atlanta Stadium8
+	Brazil and Morocco opened with a tense 1-1 deadlock, featuring goals from Vinícius Júnior (32') and Ismael Saibari (21')8. Scotland initially capitalized on a John McGinn goal (28') to defeat Haiti 1-08. However, the second rotation of matches firmly established the group leaders. Brazil routed Haiti 3-0, while Morocco edged Scotland 1-08. Consequently, Haiti is mathematically eliminated from progressing, having conceded four goals across two losses5. Brazil holds the group lead due to a superior goal differential, though Matchday 3 permutations remain vital for Morocco and Scotland5.
+Group D
+Group D includes host nation United States, alongside Paraguay, Australia, and Türkiye4. The host nation has utilized high-tempo attacking structures to guarantee their progression.
+
+
+Match
+	Date
+	Time
+	Home Team
+	Score
+	Away Team
+	Venue
+	4
+	Jun 12, 2026
+	18:00 UTC-7
+	USA
+	4 - 1
+	Paraguay
+	Los Angeles Stadium8
+	6
+	Jun 13, 2026
+	21:00 UTC-7
+	Australia
+	2 - 0
+	Türkiye
+	BC Place Vancouver8
+	31
+	Jun 19, 2026
+	12:00 UTC-7
+	USA
+	2 - 0
+	Australia
+	Seattle Stadium8
+	32
+	Jun 19, 2026
+	20:00 UTC-7
+	Türkiye
+	0 - 1
+	Paraguay
+	San Francisco Stadium8
+	59
+	Jun 25, 2026
+	19:00 UTC-7
+	Türkiye
+	3 - 2
+	USA
+	Los Angeles Stadium8
+	60
+	Jun 25, 2026
+	19:00 UTC-7
+	Paraguay
+	0 - 0
+	Australia
+	San Francisco Stadium8
+	The United States overwhelmed Paraguay 4-1 in their opener, aided by an own goal from Damian Bobadilla (7'), a brace from Folarin Balogun (31', 45+5'), and a late strike by Giovanni Reyna (90+8')8. Australia concurrently dispatched Türkiye 2-0 with goals from Nestory Irankunda (27') and Connor Metcalfe (75')8. The United States secured the top seed in Group D early by defeating Australia 2-0 on Matchday 25. Paraguay maintained their knockout aspirations by defeating Türkiye 1-05. Notably, the Paraguay-Türkiye match featured a historic moment: Paraguay's Miguel Almirón was shown a straight red card for covering his mouth while speaking to an opponent, triggering a newly instituted IFAB regulation designed to penalize unsporting conduct and dissent17.
+Group E
+Group E contains Germany, Curaçao, Côte d'Ivoire, and Ecuador4. Germany's relentless attacking prowess has severely skewed the group's goal difference metrics.
+
+
+Match
+	Date
+	Time
+	Home Team
+	Score
+	Away Team
+	Venue
+	9
+	Jun 14, 2026
+	19:00 UTC-4
+	Côte d'Ivoire
+	1 - 0
+	Ecuador
+	Philadelphia Stadium8
+	10
+	Jun 14, 2026
+	12:00 UTC-5
+	Germany
+	7 - 1
+	Curaçao
+	Houston Stadium8
+	33
+	Jun 20, 2026
+	16:00 UTC-4
+	Germany
+	2 - 1
+	Côte d'Ivoire
+	Toronto Stadium8
+	34
+	Jun 20, 2026
+	19:00 UTC-5
+	Ecuador
+	0 - 0
+	Curaçao
+	Kansas City Stadium8
+	55
+	Jun 25, 2026
+	16:00 UTC-4
+	Curaçao
+	0 - 2
+	Côte d'Ivoire
+	Philadelphia Stadium8
+	56
+	Jun 25, 2026
+	16:00 UTC-4
+	Ecuador
+	2 - 1
+	Germany
+	New York/NJ Stadium8
+	Germany opened their campaign with a devastating 7-1 victory over tournament debutants Curaçao. The barrage included goals from Felix Nmecha (6'), Nico Schlotterbeck (38'), a brace from Kai Havertz (45+5' pen, 88'), Jamal Musiala (47'), Nathaniel Brown (68'), and Deniz Undav (78')8. Curaçao's lone historical goal was netted by Livano Comenencia (21')8. Conversely, Côte d'Ivoire secured a tightly contested 1-0 win against Ecuador via a 90th-minute winner from Amad Diallo8. Germany's massive goal differential gives them immense leverage entering Matchday 215.
+Group F
+Group F consists of the Netherlands, Japan, Sweden, and Tunisia4. The opening fixtures demonstrated extraordinary offensive variance.
+
+
+Match
+	Date
+	Time
+	Home Team
+	Score
+	Away Team
+	Venue
+	11
+	Jun 14, 2026
+	15:00 UTC-5
+	Netherlands
+	2 - 2
+	Japan
+	Dallas Stadium8
+	12
+	Jun 14, 2026
+	20:00 UTC-6
+	Sweden
+	5 - 1
+	Tunisia
+	Estadio Monterrey8
+	35
+	Jun 20, 2026
+	12:00 UTC-5
+	Netherlands
+	5 - 1
+	Sweden
+	Houston Stadium8
+	36
+	Jun 20, 2026
+	22:00 UTC-6
+	Tunisia
+	0 - 4
+	Japan
+	Estadio Monterrey8
+	57
+	Jun 25, 2026
+	18:00 UTC-5
+	Japan
+	1 - 1
+	Sweden
+	Dallas Stadium8
+	58
+	Jun 25, 2026
+	18:00 UTC-5
+	Tunisia
+	1 - 3
+	Netherlands
+	Kansas City Stadium8
+	The Netherlands surrendered two distinct leads in a 2-2 draw with Japan, exchanging goals by Virgil van Dijk (51') and Crysencio Summerville (64') with equalizers from Keito Nakamura (57') and Daichi Kamada (88')8. Meanwhile, Sweden overwhelmed Tunisia 5-1, featuring a brace from Yasin Ayari (7', 90+6') alongside goals from Alexander Isak (30'), Viktor Gyökeres (59'), and Mattias Svanberg (84')8. Facing pressure in Matchday 2, the Netherlands completely dismantled Sweden 5-1, instantly repairing their goal differential and establishing control over the group's qualification pathway8.
+Group G
+Group G includes Belgium, Egypt, Iran, and New Zealand4. This group currently presents the most balanced standing profile of the tournament, with widespread parity.
+
+
+Match
+	Date
+	Time
+	Home Team
+	Score
+	Away Team
+	Venue
+	15
+	Jun 15, 2026
+	12:00 UTC-7
+	Belgium
+	1 - 1
+	Egypt
+	Seattle Stadium8
+	16
+	Jun 15, 2026
+	18:00 UTC-7
+	Iran
+	2 - 2
+	New Zealand
+	Los Angeles Stadium8
+	37
+	Jun 21, 2026
+	12:00 UTC-7
+	Belgium
+	0 - 0
+	Iran
+	Los Angeles Stadium8
+	38
+	Jun 21, 2026
+	18:00 UTC-7
+	New Zealand
+	1 - 3
+	Egypt
+	BC Place Vancouver8
+	65
+	Jun 26, 2026
+	20:00 UTC-7
+	Egypt
+	TBD
+	Iran
+	Seattle Stadium8
+	66
+	Jun 26, 2026
+	20:00 UTC-7
+	New Zealand
+	TBD
+	Belgium
+	BC Place Vancouver8
+	Belgium required an own goal from Mohamed Hany (66') to salvage a 1-1 draw against Egypt, who had led via Emam Ashour (19')8. Iran and New Zealand engaged in an open 2-2 contest; New Zealand's Elijah Just scored an impressive brace (7', 54'), but Iranian strikes from Ramin Rezaeian (32') and Mohammad Mohebbi (64') ensured shared points8. Every team sits strictly tied with a neutral goal difference entering Matchday 2, heightening the stakes for the upcoming fixtures15.
+Group H
+Group H features Spain, Cabo Verde, Saudi Arabia, and Uruguay4. Defensive solidity defined the opening window of matches.
+
+
+Match
+	Date
+	Time
+	Home Team
+	Score
+	Away Team
+	Venue
+	13
+	Jun 15, 2026
+	12:00 UTC-4
+	Spain
+	0 - 0
+	Cabo Verde
+	Atlanta Stadium8
+	14
+	Jun 15, 2026
+	18:00 UTC-4
+	Saudi Arabia
+	1 - 1
+	Uruguay
+	Miami Stadium8
+	39
+	Jun 21, 2026
+	12:00 UTC-4
+	Spain
+	4 - 0
+	Saudi Arabia
+	Atlanta Stadium8
+	40
+	Jun 21, 2026
+	18:00 UTC-4
+	Uruguay
+	2 - 2
+	Cabo Verde
+	Miami Stadium8
+	63
+	Jun 26, 2026
+	20:00 UTC-6
+	Uruguay
+	TBD
+	Spain
+	Estadio Guadalajara20
+	64
+	Jun 26, 2026
+	20:00 UTC-5
+	Cabo Verde
+	TBD
+	Saudi Arabia
+	Houston Stadium20
+	Tournament debutants Cabo Verde achieved a highly commendable 0-0 draw against heavyweight Spain, utilizing a deep low-block defense8. Saudi Arabia and Uruguay similarly split points in a 1-1 draw, with Abdulelah Al-Amri (41') and Maxi Araújo (80') trading goals8.
+Group I
+Group I consists of France, Senegal, Iraq, and Norway4. European dominance was heavily prevalent in the first matchday.
+
+
+Match
+	Date
+	Time
+	Home Team
+	Score
+	Away Team
+	Venue
+	17
+	Jun 16, 2026
+	15:00 UTC-4
+	France
+	3 - 1
+	Senegal
+	New York/NJ Stadium8
+	18
+	Jun 16, 2026
+	18:00 UTC-4
+	Iraq
+	1 - 4
+	Norway
+	Boston Stadium8
+	41
+	Jun 22, 2026
+	20:00 UTC-4
+	Norway
+	3 - 2
+	Senegal
+	New York/NJ Stadium8
+	42
+	Jun 22, 2026
+	17:00 UTC-4
+	France
+	3 - 0
+	Iraq
+	Philadelphia Stadium8
+	61
+	Jun 26, 2026
+	15:00 UTC-4
+	Norway
+	TBD
+	France
+	Boston Stadium8
+	62
+	Jun 26, 2026
+	15:00 UTC-4
+	Senegal
+	TBD
+	Iraq
+	Toronto Stadium8
+	France dispatched Senegal 3-1, establishing immediate control over the group dynamics8. Concurrently, Norway secured a decisive 4-1 victory over Iraq8. The impending Matchday 3 fixture between Norway and France (Match 61) is expected to determine the outright winner of the group, heavily impacting their subsequent Round of 32 seedings.
+Group J
+Group J features defending champions Argentina, Algeria, Austria, and Jordan4. The world champions have signaled clear intent to retain their title.
+
+
+Match
+	Date
+	Time
+	Home Team
+	Score
+	Away Team
+	Venue
+	19
+	Jun 16, 2026
+	20:00 UTC-5
+	Argentina
+	3 - 0
+	Algeria
+	Kansas City Stadium8
+	20
+	Jun 16, 2026
+	21:00 UTC-7
+	Austria
+	3 - 1
+	Jordan
+	San Francisco Stadium8
+	43
+	Jun 22, 2026
+	12:00 UTC-5
+	Argentina
+	2 - 0
+	Austria
+	Dallas Stadium8
+	44
+	Jun 22, 2026
+	20:00 UTC-7
+	Jordan
+	1 - 2
+	Algeria
+	San Francisco Stadium8
+	71
+	Jun 27, 2026
+	21:00 UTC-5
+	Jordan
+	TBD
+	Argentina
+	Dallas Stadium8
+	72
+	Jun 27, 2026
+	21:00 UTC-5
+	Algeria
+	TBD
+	Austria
+	Kansas City Stadium8
+	Argentina opened their title defense with a clinical 3-0 victory against Algeria, carried entirely by a spectacular hat-trick from Lionel Messi (17', 60', 76')8. Austria similarly dispatched debutants Jordan 3-1. Austria's goals were supplied by Romano Schmid (21'), an own goal by Yazan Al-Arab (76'), and a late stoppage-time penalty converted by Marko Arnautovic (90+12'), countering Ali Olwan's 50th-minute effort for Jordan8.
+Group K
+Group K consists of Portugal, DR Congo, Uzbekistan, and Colombia4. The opening fixtures resulted in mixed outcomes for the presumed group favorites.
+
+
+Match
+	Date
+	Time
+	Home Team
+	Score
+	Away Team
+	Venue
+	21
+	Jun 17, 2026
+	12:00 UTC-5
+	Portugal
+	1 - 1
+	DR Congo
+	Houston Stadium8
+	24
+	Jun 17, 2026
+	20:00 UTC-6
+	Uzbekistan
+	1 - 3
+	Colombia
+	Mexico City Stadium8
+	45
+	Jun 23, 2026
+	12:00 UTC-5
+	Portugal
+	5 - 0
+	Uzbekistan
+	Houston Stadium8
+	46
+	Jun 23, 2026
+	20:00 UTC-6
+	Colombia
+	1 - 0
+	DR Congo
+	Estadio Guadalajara8
+	69
+	Jun 27, 2026
+	19:30 UTC-4
+	Colombia
+	TBD
+	Portugal
+	Miami Stadium8
+	70
+	Jun 27, 2026
+	19:30 UTC-4
+	DR Congo
+	TBD
+	Uzbekistan
+	Atlanta Stadium8
+	Portugal was frustrated in a 1-1 draw against DR Congo; João Neves' early breakthrough (6') was neutralized by Yoane Wissa's stoppage-time equalizer before halftime (45+5')8. Colombia captured three points with a 3-1 victory over Uzbekistan. Goals from Daniel Muñoz (40'), Luis Díaz (65'), and Jáminton Campaz (90+9') overcame Abbosbek Fayzullaev's 60th-minute strike8.
+Group L
+Group L rounds out the group stage, featuring England, Croatia, Ghana, and Panama4.
+
+
+Match
+	Date
+	Time
+	Home Team
+	Score
+	Away Team
+	Venue
+	22
+	Jun 17, 2026
+	15:00 UTC-5
+	England
+	4 - 2
+	Croatia
+	Dallas Stadium8
+	23
+	Jun 17, 2026
+	19:00 UTC-4
+	Ghana
+	1 - 0
+	Panama
+	Toronto Stadium8
+	47
+	Jun 23, 2026
+	16:00 UTC-4
+	England
+	0 - 0
+	Ghana
+	Boston Stadium8
+	48
+	Jun 23, 2026
+	19:00 UTC-4
+	Panama
+	0 - 1
+	Croatia
+	Toronto Stadium8
+	67
+	Jun 27, 2026
+	17:00 UTC-4
+	Panama
+	TBD
+	England
+	New York/NJ Stadium8
+	68
+	Jun 27, 2026
+	17:00 UTC-4
+	Croatia
+	TBD
+	Ghana
+	Philadelphia Stadium8
+	England executed a high-scoring 4-2 victory over Croatia in an intense matchup. Harry Kane contributed a brace (12' pen, 42'), supported by Jude Bellingham (47') and Marcus Rashford (85'). Croatia’s resistance was mounted by Martin Baturina (36') and Petar Musa (45+5')8. Ghana secured a vital 1-0 win against Panama via an extreme late-game winner from Caleb Yirenkyi (90+5')8.
+Knockout Stage Architecture and Schedule
+Following the conclusion of Group L's final matches on June 27, the tournament transitions entirely to the single-elimination phase4. The implementation of the Round of 32 represents a critical logistical pivot in World Cup history3. Advancing out of the group stage now requires a team to navigate five successive knockout matches to lift the trophy, placing unprecedented physiological demands on squads and placing heavy emphasis on squad rotation. In the event of a tie at the end of regulation during any knockout match, two 15-minute periods of extra time will be played, followed by a penalty shootout if parity remains unresolved3.
+Round of 32 (Matches 73 - 88)
+Scheduled from June 28 to July 3, 20263. The introduction of the eight best third-place teams necessitates complex conditional logic for match pairings, mapping these progressing teams against group winners.
+
+
+Match
+	Date
+	Time
+	Team 1
+	Team 2
+	Venue
+	73
+	Jun 28, 2026
+	21:00 UTC-7
+	Group A Runner-up
+	Group B Runner-up
+	Los Angeles Stadium14
+	74
+	Jun 29, 2026
+	22:30 UTC-4
+	Group E Winner
+	Best 3rd (Various)
+	Boston Stadium14
+	75
+	Jun 29, 2026
+	19:00 UTC-6
+	Group F Winner
+	Group C Runner-up
+	Estadio Monterrey14
+	76
+	Jun 29, 2026
+	19:00 UTC-5
+	Group C Winner
+	Group F Runner-up
+	Houston Stadium14
+	77
+	Jun 30, 2026
+	14:00 UTC-4
+	Group I Winner
+	Best 3rd (C/D/F/G/H)
+	New York/NJ Stadium22
+	78
+	Jun 30, 2026
+	10:00 UTC-5
+	Group E Runner-up
+	Group I Runner-up
+	Dallas Stadium23
+	79
+	Jun 30, 2026
+	18:00 UTC-6
+	Group A Winner
+	Best 3rd (C/E/F/H/I)
+	Mexico City Stadium23
+	80
+	Jul 1, 2026
+	09:00 UTC-4
+	Group L Winner
+	Best 3rd (E/H/I/J/K)
+	Atlanta Stadium22
+	81
+	Jul 1, 2026
+	17:00 UTC-7
+	Group D Winner
+	Best 3rd (B/E/F/I/J)
+	San Francisco Stadium23
+	82
+	Jul 1, 2026
+	13:00 UTC-7
+	Group G Winner
+	Best 3rd (A/E/H/I/J)
+	Seattle Stadium24
+	83
+	Jul 2, 2026
+	16:00 UTC-4
+	Group K Runner-up
+	Group L Runner-up
+	Toronto Stadium22
+	84
+	Jul 2, 2026
+	12:00 UTC-7
+	Group H Winner
+	Group J Runner-up
+	Los Angeles Stadium22
+	85
+	Jul 2, 2026
+	20:00 UTC-7
+	Group B Winner
+	Best 3rd (E/F/G/I/J)
+	BC Place Vancouver24
+	86
+	Jul 3, 2026
+	15:00 UTC-4
+	Group J Winner
+	Group H Runner-up
+	Miami Stadium22
+	87
+	Jul 3, 2026
+	18:30 UTC-5
+	Group K Winner
+	Best 3rd (D/E/I/J/L)
+	Kansas City Stadium8
+	88
+	Jul 3, 2026
+	11:00 UTC-5
+	Group D Runner-up
+	Group G Runner-up
+	Dallas Stadium8
+	Round of 16 (Matches 89 - 96)
+Scheduled from July 4 to July 7, 20263. The field contracts to 16, restoring the traditional structure of a standard World Cup knockout bracket.
+
+
+Match
+	Date
+	Time
+	Team 1
+	Team 2
+	Venue
+	89
+	Jul 4, 2026
+	17:00 UTC-4
+	Winner 77
+	Winner 83
+	Philadelphia Stadium8
+	90
+	Jul 4, 2026
+	12:00 UTC-5
+	Winner 74
+	Winner 73
+	Houston Stadium8
+	91
+	Jul 5, 2026
+	16:00 UTC-4
+	Winner 75
+	Winner 84
+	New York/NJ Stadium8
+	92
+	Jul 5, 2026
+	18:00 UTC-6
+	Winner 81
+	Winner 82
+	Mexico City Stadium8
+	93
+	Jul 6, 2026
+	14:00 UTC-5
+	Winner 79
+	Winner 80
+	Dallas Stadium8
+	94
+	Jul 6, 2026
+	17:00 UTC-7
+	Winner 76
+	Winner 78
+	Seattle Stadium8
+	95
+	Jul 7, 2026
+	12:00 UTC-4
+	Winner 88
+	Winner 87
+	Atlanta Stadium8
+	96
+	Jul 7, 2026
+	13:00 UTC-7
+	Winner 86
+	Winner 85
+	BC Place Vancouver8
+	Quarter-finals (Matches 97 - 100)
+Scheduled from July 9 to July 11, 20263. By the quarter-finals, the remaining eight teams are strictly limited to the elite tiers of the tournament bracket, representing the peak of global football form.
+
+
+Match
+	Date
+	Time
+	Team 1
+	Team 2
+	Venue
+	97
+	Jul 9, 2026
+	16:00 UTC-4
+	Winner 89
+	Winner 90
+	Boston Stadium8
+	98
+	Jul 10, 2026
+	12:00 UTC-7
+	Winner 93
+	Winner 94
+	Los Angeles Stadium8
+	99
+	Jul 11, 2026
+	17:00 UTC-4
+	Winner 91
+	Winner 92
+	Miami Stadium8
+	100
+	Jul 11, 2026
+	20:00 UTC-5
+	Winner 95
+	Winner 96
+	Kansas City Stadium8
+	Semi-finals, Bronze Match, and Final (Matches 101 - 104)
+Scheduled from July 14 to July 19, 20263. The tournament culminates on the East Coast and Central venues. The Grand Final at the MetLife Stadium will serve as the crowning achievement of the 39-day event1.
+
+
+Match
+	Date
+	Time
+	Team 1
+	Team 2
+	Venue
+	101
+	Jul 14, 2026
+	14:00 UTC-5
+	Winner 97
+	Winner 98
+	Dallas Stadium8
+	102
+	Jul 15, 2026
+	15:00 UTC-4
+	Winner 99
+	Winner 100
+	Atlanta Stadium8
+	103
+	Jul 18, 2026
+	17:00 UTC-4
+	Loser 101
+	Loser 102
+	Miami Stadium4
+	104
+	Jul 19, 2026
+	15:00 UTC-4
+	Winner 101
+	Winner 102
+	New York/NJ Stadium1
+	Relational Data Modeling and Application Architecture Recommendations
+To facilitate the programmatic generation of a robust frontend web application mapping this exhaustive 104-match schedule, the underlying database schema must be meticulously structured. Constructing a local website that intelligently handles this dataset requires isolating entities into five primary relational tables: Venues, Teams, Groups, Matches, and Players (specifically for goalscorer and event data mappings)8.
+Because matches 73 through 104 rely entirely on dynamically calculated variables—specifically, the complex mathematical permutations regarding the "eight best third-placed teams"—the application's schema must accommodate dynamic placeholder inputs (e.g., 3C/D/F/G/H) until the group stage mathematically concludes8. The introduction of 104 total matches necessitates an algorithm capable of managing concurrent application states: real-time live scoring, historical data with goalscorer sub-arrays, and pending future fixtures9.
+Furthermore, the JSON structures retrieved confirm that exact kick-off times fluctuate radically based on localized broadcast windows4. Developers must utilize dynamic time-zone calculations at the user-client interface—parsing the native UTC offsets into the user's localized browser time—rather than hardcoding static strings. Implementing these architectural practices ensures the final application remains performant, logically sound, and capable of rendering the 2026 World Cup data accurately on a global scale.
+Works cited
+1. World Cup 2026 | Match schedule, fixtures, results & stadiums - FIFA, https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/match-schedule-fixtures-results-teams-stadiums
+2. Download FIFA's official 2026 World Cup schedule PDF: Full match chart, https://worldsoccertalk.com/world-cup/download-fifas-official-2026-world-cup-schedule-pdf-full-match-chart/
+3. World Cup 2026 wall chart: Printable tournament tracker, bracket to fill out groups, knockout stage and more, https://www.cbssports.com/soccer/news/world-cup-2026-wall-chart-printable-tournament-tracker/
+4. FIFA World Cup 2026: Indian fans mark these dates and timings to watch your favourites, https://www.businesstoday.in/sports/football/story/fifa-world-cup-2026-indian-fans-mark-these-dates-and-timings-to-watch-your-favourites-536767-2026-06-14
+5. 2026 World Cup Bracket, Standings: Where Teams Are As USA Wins Group D, https://www.foxsports.com/stories/soccer/world-cup-bracket-scenarios-standings
+6. 2026 World Cup Schedule – USA, Canada and Mexico - Roadtrips, https://www.roadtrips.com/world-cup/2026-world-cup-packages/schedule/
+7. GitHub - openfootball/worldcup.json: Free open public domain football data for the world cups (national teams & clubs) in JSON incl. Canada/USA/Mexico 2026, USA 2025, Qatar 2022, Russia 2018 and more - No API key required ;-), https://github.com/openfootball/worldcup.json
+8. worldcup.json/2026/worldcup.json at master · openfootball/worldcup.json · GitHub, https://github.com/openfootball/worldcup.json/blob/master/2026/worldcup.json
+9. moose25/world-cup-2026-readme-widget - GitHub, https://github.com/moose25/world-cup-2026-readme-widget
+10. FIFA26 - Schedule - Kaggle, https://www.kaggle.com/datasets/rajeshsubramanian27/fifa26-schedule
+11. abaiii168/world-cup-2026-tour-match-schedule · Datasets at Hugging Face, https://huggingface.co/datasets/abaiii168/world-cup-2026-tour-match-schedule
+12. 2026 FIFA World Cup: Complete Guide to the Tournament | Results, Schedule, Rules, Teams, Fixtures, Controversies, & Format | Britannica, https://www.britannica.com/event/2026-FIFA-World-Cup
+13. World Cup 2026: Full match schedule, groups, teams and start times - Al Jazeera, https://www.aljazeera.com/sports/2026/6/11/world-cup-2026-full-match-schedule-groups-teams-and-start-times
+14. FIFA World Cup 2026: Every RESULT from all 104 matches, https://www.thesouthafrican.com/sport/soccer/soccer-world-cup/fifa-world-cup-2026-every-result-from-all-104-matches/
+15. 2026 FIFA World Cup Standings | FOX Sports, https://www.foxsports.com/soccer/fifa-world-cup/standings
+16. Claude AI World Cup 2026 Predictions: June 19 Results Graded, https://www.nysportsday.com/2026/06/19/claude-ai-world-cup-2026-predictions-june-19-results/
+17. FIFA World Cup Day 9 recap: U.S. wins its group after Paraguay defeats Turkey, https://www.latimes.com/sports/soccer/live/fifa-world-cup-live-updates-tv-schedule-standings-results-highlights
+18. Netherlands vs Sweden Results Today: FIFA World Cup Live Score, Updates, Stats, https://heavy.com/sports/soccer/world-cup/netherlands-vs-sweden-results-today-fifa-world-cup-live-score-updates-stats/
+19. Google Sports Data, https://support.google.com/knowledgepanel/answer/9787176
+20. 2026 FIFA World Cup | Here's what to know and how to watch the world's biggest sporting event - FOX43, https://www.fox43.com/article/sports/soccer/world-cup/fifa-world-cup-soccer-viewing-guide-tv-schedule-fox43-fs1-streaming/521-1018f3f4-c7ae-498a-9444-b89db56d4cac
+21. LIVE: Germany vs Ivory Coast – World Cup 2026, https://www.aljazeera.com/sports/liveblog/2026/6/20/germany-vs-ivory-coast-live-world-cup-2026
+22. FIFA World Cup 2026 Match Schedule | Dates, Venues & Fixtures - Black Premium Limo, https://blackpremiumlimo.com/fifa-world-cup-2026-match-schedule/
+23. FIFA World Cup 2026, https://www.sfoi.org/fifa-world-cup
+24. FIFA World Cup 2026 explained in maps and charts - Al Jazeera, https://www.aljazeera.com/sports/2026/6/10/fifa-world-cup-2026-explained-in-maps-and-charts
+25. gameday - Billy's At The Beach - Seafood Restaurant in Newport Beach, CA, https://www.billysatthebeach.net/gameday
+26. The 2026 FIFA Men's World Cup schedule and how to watch - CBS News, https://www.cbsnews.com/news/world-cup-2026-schedule-how-to-watch/
+27. World Cup Tickets | Buy or Sell Tickets for World Cup 2026 Schedule - Viagogo, https://www.viagogo.com/Sports-Tickets/Soccer/Soccer-Tournament/World-Cup-Tickets
+28. FIFA World Cup 2026 Full Schedule TheSundor PDF - Scribd, https://www.scribd.com/document/1021446858/FIFA-World-Cup-2026-Full-Schedule-TheSundor-pdf
+29. World Cup 2026 Schedule | All 104 Matches, Dates & Venues - Xenia Events, https://xeniaevents.com/events/world-cup-2026-schedule/
