@@ -2089,9 +2089,12 @@
       "home": "Norway",
       "away": "France",
       "venue": "Boston Stadium",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 4
+      },
+      "winner": "France",
       "nextMatchId": null
     },
     {
@@ -2104,9 +2107,12 @@
       "home": "Senegal",
       "away": "Iraq",
       "venue": "Toronto Stadium",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
+      "status": "finished",
+      "score": {
+        "home": 5,
+        "away": 0
+      },
+      "winner": "Senegal",
       "nextMatchId": null
     },
     {
@@ -2119,9 +2125,12 @@
       "home": "Uruguay",
       "away": "Spain",
       "venue": "Estadio Guadalajara",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "winner": "Spain",
       "nextMatchId": null
     },
     {
@@ -2134,8 +2143,11 @@
       "home": "Cabo Verde",
       "away": "Saudi Arabia",
       "venue": "Houston Stadium",
-      "status": "scheduled",
-      "score": null,
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
       "winner": null,
       "nextMatchId": null
     },
@@ -2149,8 +2161,11 @@
       "home": "Egypt",
       "away": "Iran",
       "venue": "Seattle Stadium",
-      "status": "scheduled",
-      "score": null,
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
       "winner": null,
       "nextMatchId": null
     },
@@ -2164,9 +2179,12 @@
       "home": "New Zealand",
       "away": "Belgium",
       "venue": "BC Place Vancouver",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 5
+      },
+      "winner": "Belgium",
       "nextMatchId": null
     },
     {

@@ -102,6 +102,7 @@ Spot-check in JSON or locally (`npm run dev`):
 - Updated matches have `"status": "finished"` and `"score": { "home", "away" }`.
 - `"winner"` is set for finished matches.
 - Group standings / bracket resolution update automatically from scores.
+- Best 3rd Round of 32 slots resolve once enough group-stage results exist (`python scripts/verify-third-place.py` to inspect).
 
 ### Step 5 — Commit and push
 

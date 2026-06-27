@@ -1,4 +1,10 @@
 import type { GroupStanding, Match, ResolvedMatch, TeamSlotStatus, TournamentData } from "../types";
+import {
+  computeThirdPlaceContext,
+  resolveBestThirdSlot,
+  winnerGroupForBestThirdSlot,
+  type ThirdPlaceContext,
+} from "./third-place";
 
 const GROUP_WINNER = /^Group ([A-L]) Winner$/;
 const GROUP_RUNNER = /^Group ([A-L]) Runner-up$/;
@@ -129,9 +135,12 @@ function groupIsComplete(group: string, matches: Match[]): boolean {
 
 function resolveTeamSlot(
   label: string,
+  match: Match,
+  side: "home" | "away",
   matchesById: Map<number, Match | ResolvedMatch>,
   standings: Record<string, GroupStanding[]>,
   allMatches: Match[],
+  thirdPlace: ThirdPlaceContext,
 ): ResolvedTeamSlot {
   const winnerMatch = label.match(MATCH_WINNER);
   if (winnerMatch) {
@@ -170,7 +179,14 @@ function resolveTeamSlot(
       : { label, status: "placeholder" };
   }
 
-  if (label.startsWith("Best 3rd")) return { label, status: "placeholder" };
+  if (label.startsWith("Best 3rd")) {
+    const winnerGroup = winnerGroupForBestThirdSlot(match, side);
+    if (!winnerGroup) return { label, status: "placeholder" };
+    const resolved = resolveBestThirdSlot(label, winnerGroup, standings, thirdPlace);
+    return resolved.team
+      ? { label: resolved.team, status: resolved.status }
+      : { label, status: "placeholder" };
+  }
 
   return { label, status: "secured" };
 }
@@ -178,10 +194,11 @@ function resolveTeamSlot(
 export function resolveMatches(data: TournamentData): ResolvedMatch[] {
   const matchesById = new Map(data.matches.map((match) => [match.id, match]));
   const standings = computeGroupStandings(data.groups, data.matches);
+  const thirdPlace = computeThirdPlaceContext(standings, data.matches);
 
   const resolved = data.matches.map((match) => {
-    const home = resolveTeamSlot(match.home, matchesById, standings, data.matches);
-    const away = resolveTeamSlot(match.away, matchesById, standings, data.matches);
+    const home = resolveTeamSlot(match.home, match, "home", matchesById, standings, data.matches, thirdPlace);
+    const away = resolveTeamSlot(match.away, match, "away", matchesById, standings, data.matches, thirdPlace);
 
     return {
       ...match,
@@ -195,8 +212,8 @@ export function resolveMatches(data: TournamentData): ResolvedMatch[] {
 
   const resolvedById = new Map(resolved.map((match) => [match.id, match]));
   return resolved.map((match) => {
-    const home = resolveTeamSlot(match.home, resolvedById, standings, data.matches);
-    const away = resolveTeamSlot(match.away, resolvedById, standings, data.matches);
+    const home = resolveTeamSlot(match.home, match, "home", resolvedById, standings, data.matches, thirdPlace);
+    const away = resolveTeamSlot(match.away, match, "away", resolvedById, standings, data.matches, thirdPlace);
     const resolvedHome = home.label;
     const resolvedAway = away.label;
     const resolvedWinner =

@@ -463,14 +463,14 @@ Match
 	Jun 26, 2026
 	20:00 UTC-7
 	Egypt
-	TBD
+	1 - 1
 	Iran
 	Seattle Stadium8
 	66
 	Jun 26, 2026
 	20:00 UTC-7
 	New Zealand
-	TBD
+	1 - 5
 	Belgium
 	BC Place Vancouver8
 	Belgium required an own goal from Mohamed Hany (66') to salvage a 1-1 draw against Egypt, who had led via Emam Ashour (19')8. Iran and New Zealand engaged in an open 2-2 contest; New Zealand's Elijah Just scored an impressive brace (7', 54'), but Iranian strikes from Ramin Rezaeian (32') and Mohammad Mohebbi (64') ensured shared points8. Every team sits strictly tied with a neutral goal difference entering Matchday 2, heightening the stakes for the upcoming fixtures15.
@@ -517,14 +517,14 @@ Match
 	Jun 26, 2026
 	20:00 UTC-6
 	Uruguay
-	TBD
+	0 - 1
 	Spain
 	Estadio Guadalajara20
 	64
 	Jun 26, 2026
 	20:00 UTC-5
 	Cabo Verde
-	TBD
+	0 - 0
 	Saudi Arabia
 	Houston Stadium20
 	Tournament debutants Cabo Verde achieved a highly commendable 0-0 draw against heavyweight Spain, utilizing a deep low-block defense8. Saudi Arabia and Uruguay similarly split points in a 1-1 draw, with Abdulelah Al-Amri (41') and Maxi Araújo (80') trading goals8.
@@ -571,14 +571,14 @@ Match
 	Jun 26, 2026
 	15:00 UTC-4
 	Norway
-	TBD
+	1 - 4
 	France
 	Boston Stadium8
 	62
 	Jun 26, 2026
 	15:00 UTC-4
 	Senegal
-	TBD
+	5 - 0
 	Iraq
 	Toronto Stadium8
 	France dispatched Senegal 3-1, establishing immediate control over the group dynamics8. Concurrently, Norway secured a decisive 4-1 victory over Iraq8. The impending Matchday 3 fixture between Norway and France (Match 61) is expected to determine the outright winner of the group, heavily impacting their subsequent Round of 32 seedings.

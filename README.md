@@ -5,7 +5,7 @@ Multi-page web app for the 2026 FIFA World Cup (48 teams, 12 groups, 104 matches
 ## Pages
 
 - **Group Stage** — standings and collapsible match history per group
-- **Bracket** — ESPN-style knockout tree (Round of 32 through Final)
+- **Bracket** — ESPN-style knockout tree (Round of 32 through 3rd Place & Final)
 - **Upcoming** — scheduled fixtures with local kickoff times
 
 ## Data
@@ -30,6 +30,8 @@ Quick version:
 4. Commit both the source text file and `data/matches.json`.
 
 See `scripts/compare-openfootball.py` to diff your data against the [openfootball/worldcup.json](https://github.com/openfootball/worldcup.json) public feed.
+
+Round of 32 **Best 3rd** slots are resolved from live group standings using FIFA's Annex C lookup table (`src/lib/third-place.ts`). Run `python scripts/verify-third-place.py` to print projected assignments.
 
 ## Cursor skill
 
