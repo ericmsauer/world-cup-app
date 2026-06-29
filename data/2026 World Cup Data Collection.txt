@@ -625,14 +625,14 @@ Match
 	Jun 27, 2026
 	21:00 UTC-5
 	Jordan
-	TBD
+	1 - 3
 	Argentina
 	Dallas Stadium8
 	72
 	Jun 27, 2026
 	21:00 UTC-5
 	Algeria
-	TBD
+	3 - 3
 	Austria
 	Kansas City Stadium8
 	Argentina opened their title defense with a clinical 3-0 victory against Algeria, carried entirely by a spectacular hat-trick from Lionel Messi (17', 60', 76')8. Austria similarly dispatched debutants Jordan 3-1. Austria's goals were supplied by Romano Schmid (21'), an own goal by Yazan Al-Arab (76'), and a late stoppage-time penalty converted by Marko Arnautovic (90+12'), countering Ali Olwan's 50th-minute effort for Jordan8.
@@ -679,14 +679,14 @@ Match
 	Jun 27, 2026
 	19:30 UTC-4
 	Colombia
-	TBD
+	0 - 0
 	Portugal
 	Miami Stadium8
 	70
 	Jun 27, 2026
 	19:30 UTC-4
 	DR Congo
-	TBD
+	3 - 1
 	Uzbekistan
 	Atlanta Stadium8
 	Portugal was frustrated in a 1-1 draw against DR Congo; João Neves' early breakthrough (6') was neutralized by Yoane Wissa's stoppage-time equalizer before halftime (45+5')8. Colombia captured three points with a 3-1 victory over Uzbekistan. Goals from Daniel Muñoz (40'), Luis Díaz (65'), and Jáminton Campaz (90+9') overcame Abbosbek Fayzullaev's 60th-minute strike8.
@@ -733,14 +733,14 @@ Match
 	Jun 27, 2026
 	17:00 UTC-4
 	Panama
-	TBD
+	0 - 2
 	England
 	New York/NJ Stadium8
 	68
 	Jun 27, 2026
 	17:00 UTC-4
 	Croatia
-	TBD
+	2 - 1
 	Ghana
 	Philadelphia Stadium8
 	England executed a high-scoring 4-2 victory over Croatia in an intense matchup. Harry Kane contributed a brace (12' pen, 42'), supported by Jude Bellingham (47') and Marcus Rashford (85'). Croatia’s resistance was mounted by Martin Baturina (36') and Petar Musa (45+5')8. Ghana secured a vital 1-0 win against Panama via an extreme late-game winner from Caleb Yirenkyi (90+5')8.
@@ -760,12 +760,14 @@ Match
 	Jun 28, 2026
 	21:00 UTC-7
 	Group A Runner-up
+	0 - 1
 	Group B Runner-up
 	Los Angeles Stadium14
 	74
 	Jun 29, 2026
 	22:30 UTC-4
 	Group E Winner
+	1 - 1
 	Best 3rd (Various)
 	Boston Stadium14
 	75
@@ -778,6 +780,7 @@ Match
 	Jun 29, 2026
 	19:00 UTC-5
 	Group C Winner
+	2 - 1
 	Group F Runner-up
 	Houston Stadium14
 	77
@@ -865,50 +868,50 @@ Match
 	89
 	Jul 4, 2026
 	17:00 UTC-4
+	Winner 74
 	Winner 77
-	Winner 83
 	Philadelphia Stadium8
 	90
 	Jul 4, 2026
 	12:00 UTC-5
-	Winner 74
 	Winner 73
+	Winner 75
 	Houston Stadium8
 	91
 	Jul 5, 2026
 	16:00 UTC-4
-	Winner 75
-	Winner 84
+	Winner 76
+	Winner 78
 	New York/NJ Stadium8
 	92
 	Jul 5, 2026
 	18:00 UTC-6
-	Winner 81
-	Winner 82
+	Winner 79
+	Winner 80
 	Mexico City Stadium8
 	93
 	Jul 6, 2026
 	14:00 UTC-5
-	Winner 79
-	Winner 80
+	Winner 83
+	Winner 84
 	Dallas Stadium8
 	94
 	Jul 6, 2026
 	17:00 UTC-7
-	Winner 76
-	Winner 78
+	Winner 81
+	Winner 82
 	Seattle Stadium8
 	95
 	Jul 7, 2026
 	12:00 UTC-4
+	Winner 86
 	Winner 88
-	Winner 87
 	Atlanta Stadium8
 	96
 	Jul 7, 2026
 	13:00 UTC-7
-	Winner 86
 	Winner 85
+	Winner 87
 	BC Place Vancouver8
 	Quarter-finals (Matches 97 - 100)
 Scheduled from July 9 to July 11, 20263. By the quarter-finals, the remaining eight teams are strictly limited to the elite tiers of the tournament bracket, representing the peak of global football form.

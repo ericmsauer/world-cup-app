@@ -2197,9 +2197,12 @@
       "home": "Panama",
       "away": "England",
       "venue": "New York/NJ Stadium",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "winner": "England",
       "nextMatchId": null
     },
     {
@@ -2212,9 +2215,12 @@
       "home": "Croatia",
       "away": "Ghana",
       "venue": "Philadelphia Stadium",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
+      "status": "finished",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "winner": "Croatia",
       "nextMatchId": null
     },
     {
@@ -2227,8 +2233,11 @@
       "home": "Colombia",
       "away": "Portugal",
       "venue": "Miami Stadium",
-      "status": "scheduled",
-      "score": null,
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
       "winner": null,
       "nextMatchId": null
     },
@@ -2242,9 +2251,12 @@
       "home": "DR Congo",
       "away": "Uzbekistan",
       "venue": "Atlanta Stadium",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
+      "status": "finished",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "winner": "DR Congo",
       "nextMatchId": null
     },
     {
@@ -2257,9 +2269,12 @@
       "home": "Jordan",
       "away": "Argentina",
       "venue": "Dallas Stadium",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "winner": "Argentina",
       "nextMatchId": null
     },
     {
@@ -2272,8 +2287,11 @@
       "home": "Algeria",
       "away": "Austria",
       "venue": "Kansas City Stadium",
-      "status": "scheduled",
-      "score": null,
+      "status": "finished",
+      "score": {
+        "home": 3,
+        "away": 3
+      },
       "winner": null,
       "nextMatchId": null
     },
@@ -2287,10 +2305,20 @@
       "home": "Group A Runner-up",
       "away": "Group B Runner-up",
       "venue": "Los Angeles Stadium",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
-      "nextMatchId": 90
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "winner": "Group B Runner-up",
+      "nextMatchId": 90,
+      "scorers": [
+        {
+          "team": "away",
+          "player": "Stephen Eustáquio",
+          "minute": "90+2"
+        }
+      ]
     },
     {
       "id": 74,
@@ -2302,10 +2330,25 @@
       "home": "Group E Winner",
       "away": "Best 3rd (Various)",
       "venue": "Boston Stadium",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
-      "nextMatchId": 90
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "winner": "Best 3rd (Various)",
+      "nextMatchId": 89,
+      "scorers": [
+        {
+          "team": "away",
+          "player": "Julio Enciso",
+          "minute": 42
+        },
+        {
+          "team": "home",
+          "player": "Kai Havertz",
+          "minute": 54
+        }
+      ]
     },
     {
       "id": 75,
@@ -2320,7 +2363,7 @@
       "status": "scheduled",
       "score": null,
       "winner": null,
-      "nextMatchId": 91
+      "nextMatchId": 90
     },
     {
       "id": 76,
@@ -2332,10 +2375,30 @@
       "home": "Group C Winner",
       "away": "Group F Runner-up",
       "venue": "Houston Stadium",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
-      "nextMatchId": 94
+      "status": "finished",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "winner": "Group C Winner",
+      "nextMatchId": 91,
+      "scorers": [
+        {
+          "team": "away",
+          "player": "Kaishu Sano",
+          "minute": 29
+        },
+        {
+          "team": "home",
+          "player": "Casemiro",
+          "minute": 56
+        },
+        {
+          "team": "home",
+          "player": "Gabriel Martinelli",
+          "minute": "90+5"
+        }
+      ]
     },
     {
       "id": 77,
@@ -2365,7 +2428,7 @@
       "status": "scheduled",
       "score": null,
       "winner": null,
-      "nextMatchId": 94
+      "nextMatchId": 91
     },
     {
       "id": 79,
@@ -2380,7 +2443,7 @@
       "status": "scheduled",
       "score": null,
       "winner": null,
-      "nextMatchId": 93
+      "nextMatchId": 92
     },
     {
       "id": 80,
@@ -2395,7 +2458,7 @@
       "status": "scheduled",
       "score": null,
       "winner": null,
-      "nextMatchId": 93
+      "nextMatchId": 92
     },
     {
       "id": 81,
@@ -2410,7 +2473,7 @@
       "status": "scheduled",
       "score": null,
       "winner": null,
-      "nextMatchId": 92
+      "nextMatchId": 94
     },
     {
       "id": 82,
@@ -2425,7 +2488,7 @@
       "status": "scheduled",
       "score": null,
       "winner": null,
-      "nextMatchId": 92
+      "nextMatchId": 94
     },
     {
       "id": 83,
@@ -2440,7 +2503,7 @@
       "status": "scheduled",
       "score": null,
       "winner": null,
-      "nextMatchId": 89
+      "nextMatchId": 93
     },
     {
       "id": 84,
@@ -2455,7 +2518,7 @@
       "status": "scheduled",
       "score": null,
       "winner": null,
-      "nextMatchId": 91
+      "nextMatchId": 93
     },
     {
       "id": 85,
@@ -2485,7 +2548,7 @@
       "status": "scheduled",
       "score": null,
       "winner": null,
-      "nextMatchId": 96
+      "nextMatchId": 95
     },
     {
       "id": 87,
@@ -2500,7 +2563,7 @@
       "status": "scheduled",
       "score": null,
       "winner": null,
-      "nextMatchId": 95
+      "nextMatchId": 96
     },
     {
       "id": 88,
@@ -2524,8 +2587,8 @@
       "date": "2026-07-04",
       "time": "17:00",
       "utcOffset": "-04:00",
-      "home": "Winner 77",
-      "away": "Winner 83",
+      "home": "Winner 74",
+      "away": "Winner 77",
       "venue": "Philadelphia Stadium",
       "status": "scheduled",
       "score": null,
@@ -2539,8 +2602,8 @@
       "date": "2026-07-04",
       "time": "12:00",
       "utcOffset": "-05:00",
-      "home": "Winner 74",
-      "away": "Winner 73",
+      "home": "Winner 73",
+      "away": "Winner 75",
       "venue": "Houston Stadium",
       "status": "scheduled",
       "score": null,
@@ -2554,8 +2617,8 @@
       "date": "2026-07-05",
       "time": "16:00",
       "utcOffset": "-04:00",
-      "home": "Winner 75",
-      "away": "Winner 84",
+      "home": "Winner 76",
+      "away": "Winner 78",
       "venue": "New York/NJ Stadium",
       "status": "scheduled",
       "score": null,
@@ -2569,8 +2632,8 @@
       "date": "2026-07-05",
       "time": "18:00",
       "utcOffset": "-06:00",
-      "home": "Winner 81",
-      "away": "Winner 82",
+      "home": "Winner 79",
+      "away": "Winner 80",
       "venue": "Mexico City Stadium",
       "status": "scheduled",
       "score": null,
@@ -2584,8 +2647,8 @@
       "date": "2026-07-06",
       "time": "14:00",
       "utcOffset": "-05:00",
-      "home": "Winner 79",
-      "away": "Winner 80",
+      "home": "Winner 83",
+      "away": "Winner 84",
       "venue": "Dallas Stadium",
       "status": "scheduled",
       "score": null,
@@ -2599,8 +2662,8 @@
       "date": "2026-07-06",
       "time": "17:00",
       "utcOffset": "-07:00",
-      "home": "Winner 76",
-      "away": "Winner 78",
+      "home": "Winner 81",
+      "away": "Winner 82",
       "venue": "Seattle Stadium",
       "status": "scheduled",
       "score": null,
@@ -2614,8 +2677,8 @@
       "date": "2026-07-07",
       "time": "12:00",
       "utcOffset": "-04:00",
-      "home": "Winner 88",
-      "away": "Winner 87",
+      "home": "Winner 86",
+      "away": "Winner 88",
       "venue": "Atlanta Stadium",
       "status": "scheduled",
       "score": null,
@@ -2629,8 +2692,8 @@
       "date": "2026-07-07",
       "time": "13:00",
       "utcOffset": "-07:00",
-      "home": "Winner 86",
-      "away": "Winner 85",
+      "home": "Winner 85",
+      "away": "Winner 87",
       "venue": "BC Place Vancouver",
       "status": "scheduled",
       "score": null,

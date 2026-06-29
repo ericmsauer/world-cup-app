@@ -145,10 +145,16 @@ function resolveTeamSlot(
   const winnerMatch = label.match(MATCH_WINNER);
   if (winnerMatch) {
     const source = matchesById.get(Number(winnerMatch[1]));
-    const resolvedWinner = source && "resolvedWinner" in source ? source.resolvedWinner : source?.winner;
-    return source?.winner
-      ? { label: resolvedWinner ?? source.winner, status: "secured" }
-      : { label, status: "placeholder" };
+    if (!source?.winner) return { label, status: "placeholder" };
+    const resolvedHome = "resolvedHome" in source ? source.resolvedHome : source.home;
+    const resolvedAway = "resolvedAway" in source ? source.resolvedAway : source.away;
+    const team =
+      source.winner === source.home
+        ? resolvedHome
+        : source.winner === source.away
+          ? resolvedAway
+          : source.winner;
+    return { label: team, status: "secured" };
   }
 
   const loserMatch = label.match(MATCH_LOSER);

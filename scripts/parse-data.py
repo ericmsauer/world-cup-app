@@ -77,20 +77,20 @@ for group, ids in group_match_lists.items():
 
 BRACKET_LINKS: dict[int, int | None] = {
     73: 90,
-    74: 90,
-    75: 91,
-    76: 94,
+    74: 89,
+    75: 90,
+    76: 91,
     77: 89,
-    78: 94,
-    79: 93,
-    80: 93,
-    81: 92,
-    82: 92,
-    83: 89,
-    84: 91,
+    78: 91,
+    79: 92,
+    80: 92,
+    81: 94,
+    82: 94,
+    83: 93,
+    84: 93,
     85: 96,
-    86: 96,
-    87: 95,
+    86: 95,
+    87: 96,
     88: 95,
     89: 97,
     90: 97,
@@ -351,6 +351,21 @@ SCORERS: dict[int, list[dict]] = {
         {"team": "home", "player": "Marcus Rashford", "minute": 85},
     ],
     23: [{"team": "home", "player": "Caleb Yirenkyi", "minute": "90+5"}],
+    73: [{"team": "away", "player": "Stephen Eustáquio", "minute": "90+2"}],
+    74: [
+        {"team": "away", "player": "Julio Enciso", "minute": 42},
+        {"team": "home", "player": "Kai Havertz", "minute": 54},
+    ],
+    76: [
+        {"team": "away", "player": "Kaishu Sano", "minute": 29},
+        {"team": "home", "player": "Casemiro", "minute": 56},
+        {"team": "home", "player": "Gabriel Martinelli", "minute": "90+5"},
+    ],
+}
+
+# Knockout ties decided on penalties after a draw — winner side relative to the match row.
+PENALTY_WINNERS: dict[int, str] = {
+    74: "away",  # Paraguay beat Germany after 1-1 AET
 }
 
 
@@ -403,6 +418,15 @@ def winner_from_score(home: str, away: str, score: dict) -> str | None:
     return None
 
 
+def _match_winner(match_id: int, home: str, away: str, score: dict | None) -> str | None:
+    if not score:
+        return None
+    winner = winner_from_score(home, away, score)
+    if winner is None and match_id in PENALTY_WINNERS:
+        return home if PENALTY_WINNERS[match_id] == "home" else away
+    return winner
+
+
 def parse_matches(text: str) -> list[dict]:
     lines = [line.strip() for line in text.splitlines()]
     matches: list[dict] = []
@@ -452,7 +476,7 @@ def parse_matches(text: str) -> list[dict]:
             "venue": venue,
             "status": status,
             "score": score,
-            "winner": winner_from_score(home, away, score) if score else None,
+            "winner": _match_winner(match_id, home, away, score),
             "nextMatchId": BRACKET_LINKS.get(match_id),
         }
         if match_id in SCORERS:
