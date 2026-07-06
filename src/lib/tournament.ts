@@ -128,45 +128,75 @@ type ResolvedTeamSlot = {
   status: TeamSlotStatus;
 };
 
+type ResolutionContext = {
+  matchesById: Map<number, Match | ResolvedMatch>;
+  standings: Record<string, GroupStanding[]>;
+  allMatches: Match[];
+  thirdPlace: ThirdPlaceContext;
+};
+
 function groupIsComplete(group: string, matches: Match[]): boolean {
   const groupMatches = matches.filter((match) => match.group === group);
   return groupMatches.length > 0 && groupMatches.every((match) => match.status === "finished");
+}
+
+function resolveSides(
+  source: Match | ResolvedMatch,
+  ctx: ResolutionContext,
+): { home: string; away: string } {
+  return {
+    home: resolveTeamSlot(source.home, source, "home", ctx).label,
+    away: resolveTeamSlot(source.away, source, "away", ctx).label,
+  };
+}
+
+/** Pick the winning team from a finished knockout (or group) match. */
+function winnerFromFinishedMatch(
+  source: Match | ResolvedMatch,
+  ctx: ResolutionContext,
+): string | null {
+  if (source.status !== "finished" || !source.score) return null;
+  const { home, away } = resolveSides(source, ctx);
+  const { home: homeGoals, away: awayGoals } = source.score;
+  if (homeGoals > awayGoals) return home;
+  if (awayGoals > homeGoals) return away;
+  if (source.winner === source.home) return home;
+  if (source.winner === source.away) return away;
+  return null;
+}
+
+function loserFromFinishedMatch(
+  source: Match | ResolvedMatch,
+  ctx: ResolutionContext,
+): string | null {
+  const winner = winnerFromFinishedMatch(source, ctx);
+  if (!winner) return null;
+  const { home, away } = resolveSides(source, ctx);
+  return winner === home ? away : home;
 }
 
 function resolveTeamSlot(
   label: string,
   match: Match,
   side: "home" | "away",
-  matchesById: Map<number, Match | ResolvedMatch>,
-  standings: Record<string, GroupStanding[]>,
-  allMatches: Match[],
-  thirdPlace: ThirdPlaceContext,
+  ctx: ResolutionContext,
 ): ResolvedTeamSlot {
+  const { matchesById, standings, allMatches, thirdPlace } = ctx;
+
   const winnerMatch = label.match(MATCH_WINNER);
   if (winnerMatch) {
     const source = matchesById.get(Number(winnerMatch[1]));
-    if (!source?.winner) return { label, status: "placeholder" };
-    const resolvedHome = "resolvedHome" in source ? source.resolvedHome : source.home;
-    const resolvedAway = "resolvedAway" in source ? source.resolvedAway : source.away;
-    const team =
-      source.winner === source.home
-        ? resolvedHome
-        : source.winner === source.away
-          ? resolvedAway
-          : source.winner;
-    return { label: team, status: "secured" };
+    if (!source) return { label, status: "placeholder" };
+    const team = winnerFromFinishedMatch(source, ctx);
+    return team ? { label: team, status: "secured" } : { label, status: "placeholder" };
   }
 
   const loserMatch = label.match(MATCH_LOSER);
   if (loserMatch) {
     const source = matchesById.get(Number(loserMatch[1]));
-    if (!source?.winner || !source.score) return { label, status: "placeholder" };
-    const resolvedHome = "resolvedHome" in source ? source.resolvedHome : source.home;
-    const resolvedAway = "resolvedAway" in source ? source.resolvedAway : source.away;
-    return {
-      label: source.home === source.winner ? resolvedAway : resolvedHome,
-      status: "secured",
-    };
+    if (!source) return { label, status: "placeholder" };
+    const team = loserFromFinishedMatch(source, ctx);
+    return team ? { label: team, status: "secured" } : { label, status: "placeholder" };
   }
 
   const groupWinner = label.match(GROUP_WINNER);
@@ -198,46 +228,28 @@ function resolveTeamSlot(
 }
 
 export function resolveMatches(data: TournamentData): ResolvedMatch[] {
-  const matchesById = new Map(data.matches.map((match) => [match.id, match]));
+  const matchesById = new Map<number, Match | ResolvedMatch>(
+    data.matches.map((match) => [match.id, match]),
+  );
   const standings = computeGroupStandings(data.groups, data.matches);
   const thirdPlace = computeThirdPlaceContext(standings, data.matches);
+  const ctx: ResolutionContext = { matchesById, standings, allMatches: data.matches, thirdPlace };
 
   const resolved = data.matches.map((match) => {
-    const home = resolveTeamSlot(match.home, match, "home", matchesById, standings, data.matches, thirdPlace);
-    const away = resolveTeamSlot(match.away, match, "away", matchesById, standings, data.matches, thirdPlace);
+    const home = resolveTeamSlot(match.home, match, "home", ctx);
+    const away = resolveTeamSlot(match.away, match, "away", ctx);
 
     return {
       ...match,
       resolvedHome: home.label,
       resolvedAway: away.label,
-      resolvedWinner: match.winner,
+      resolvedWinner: winnerFromFinishedMatch(match, ctx),
       resolvedHomeStatus: home.status,
       resolvedAwayStatus: away.status,
     };
   });
 
-  const resolvedById = new Map(resolved.map((match) => [match.id, match]));
-  return resolved.map((match) => {
-    const home = resolveTeamSlot(match.home, match, "home", resolvedById, standings, data.matches, thirdPlace);
-    const away = resolveTeamSlot(match.away, match, "away", resolvedById, standings, data.matches, thirdPlace);
-    const resolvedHome = home.label;
-    const resolvedAway = away.label;
-    const resolvedWinner =
-      match.winner === match.home
-        ? resolvedHome
-        : match.winner === match.away
-          ? resolvedAway
-          : match.winner;
-
-    return {
-      ...match,
-      resolvedHome,
-      resolvedAway,
-      resolvedWinner,
-      resolvedHomeStatus: home.status,
-      resolvedAwayStatus: away.status,
-    };
-  });
+  return resolved;
 }
 
 export function getFinishedMatches(matches: ResolvedMatch[]): ResolvedMatch[] {

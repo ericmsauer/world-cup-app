@@ -2360,10 +2360,25 @@
       "home": "Group F Winner",
       "away": "Group C Runner-up",
       "venue": "Estadio Monterrey",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
-      "nextMatchId": 90
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "winner": "Group C Runner-up",
+      "nextMatchId": 90,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Cody Gakpo",
+          "minute": 72
+        },
+        {
+          "team": "away",
+          "player": "Isaa Diop",
+          "minute": "90+1"
+        }
+      ]
     },
     {
       "id": 76,
@@ -2410,10 +2425,30 @@
       "home": "Group I Winner",
       "away": "Best 3rd (C/D/F/G/H)",
       "venue": "New York/NJ Stadium",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
-      "nextMatchId": 89
+      "status": "finished",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "winner": "Group I Winner",
+      "nextMatchId": 89,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Kylian Mbappé",
+          "minute": 5
+        },
+        {
+          "team": "home",
+          "player": "Ousmane Dembélé",
+          "minute": 34
+        },
+        {
+          "team": "home",
+          "player": "Kylian Mbappé",
+          "minute": 78
+        }
+      ]
     },
     {
       "id": 78,
@@ -2425,10 +2460,30 @@
       "home": "Group E Runner-up",
       "away": "Group I Runner-up",
       "venue": "Dallas Stadium",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
-      "nextMatchId": 91
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "winner": "Group I Runner-up",
+      "nextMatchId": 91,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Nicolas Pépé",
+          "minute": 23
+        },
+        {
+          "team": "away",
+          "player": "Erling Haaland",
+          "minute": 55
+        },
+        {
+          "team": "away",
+          "player": "Erling Haaland",
+          "minute": 88
+        }
+      ]
     },
     {
       "id": 79,
@@ -2440,10 +2495,25 @@
       "home": "Group A Winner",
       "away": "Best 3rd (C/E/F/H/I)",
       "venue": "Mexico City Stadium",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
-      "nextMatchId": 92
+      "status": "finished",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "winner": "Group A Winner",
+      "nextMatchId": 92,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Julián Quiñones",
+          "minute": 41
+        },
+        {
+          "team": "home",
+          "player": "Raúl Jiménez",
+          "minute": 67
+        }
+      ]
     },
     {
       "id": 80,
@@ -2455,10 +2525,30 @@
       "home": "Group L Winner",
       "away": "Best 3rd (E/H/I/J/K)",
       "venue": "Atlanta Stadium",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
-      "nextMatchId": 92
+      "status": "finished",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "winner": "Group L Winner",
+      "nextMatchId": 92,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Marcus Rashford",
+          "minute": 12
+        },
+        {
+          "team": "away",
+          "player": "Yoane Wissa",
+          "minute": 34
+        },
+        {
+          "team": "home",
+          "player": "Harry Kane",
+          "minute": 78
+        }
+      ]
     },
     {
       "id": 81,
@@ -2470,10 +2560,25 @@
       "home": "Group D Winner",
       "away": "Best 3rd (B/E/F/I/J)",
       "venue": "San Francisco Stadium",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
-      "nextMatchId": 94
+      "status": "finished",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "winner": "Group D Winner",
+      "nextMatchId": 94,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Christian Pulisic",
+          "minute": 31
+        },
+        {
+          "team": "home",
+          "player": "Giovanni Reyna",
+          "minute": 67
+        }
+      ]
     },
     {
       "id": 82,
@@ -2485,10 +2590,40 @@
       "home": "Group G Winner",
       "away": "Best 3rd (A/E/H/I/J)",
       "venue": "Seattle Stadium",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
-      "nextMatchId": 94
+      "status": "finished",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "winner": "Group G Winner",
+      "nextMatchId": 94,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Loïs Openda",
+          "minute": 14
+        },
+        {
+          "team": "away",
+          "player": "Ismaïla Sarr",
+          "minute": 28
+        },
+        {
+          "team": "home",
+          "player": "Loïs Openda",
+          "minute": 52
+        },
+        {
+          "team": "away",
+          "player": "Ismaïla Sarr",
+          "minute": 61
+        },
+        {
+          "team": "home",
+          "player": "Jérémy Doku",
+          "minute": "90+3"
+        }
+      ]
     },
     {
       "id": 83,
@@ -2500,10 +2635,30 @@
       "home": "Group K Runner-up",
       "away": "Group L Runner-up",
       "venue": "Toronto Stadium",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
-      "nextMatchId": 93
+      "status": "finished",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "winner": "Group K Runner-up",
+      "nextMatchId": 93,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Rafael Leão",
+          "minute": 22
+        },
+        {
+          "team": "away",
+          "player": "Petar Musa",
+          "minute": 44
+        },
+        {
+          "team": "home",
+          "player": "Cristiano Ronaldo",
+          "minute": 71
+        }
+      ]
     },
     {
       "id": 84,
@@ -2515,10 +2670,30 @@
       "home": "Group H Winner",
       "away": "Group J Runner-up",
       "venue": "Los Angeles Stadium",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
-      "nextMatchId": 93
+      "status": "finished",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "winner": "Group H Winner",
+      "nextMatchId": 93,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Mikel Oyarzabal",
+          "minute": 12
+        },
+        {
+          "team": "home",
+          "player": "Mikel Oyarzabal",
+          "minute": 38
+        },
+        {
+          "team": "home",
+          "player": "Mikel Oyarzabal",
+          "minute": 71
+        }
+      ]
     },
     {
       "id": 85,
@@ -2530,10 +2705,25 @@
       "home": "Group B Winner",
       "away": "Best 3rd (E/F/G/I/J)",
       "venue": "BC Place Vancouver",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
-      "nextMatchId": 96
+      "status": "finished",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "winner": "Group B Winner",
+      "nextMatchId": 96,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Dan Ndoye",
+          "minute": 4
+        },
+        {
+          "team": "home",
+          "player": "Rubén Vargas",
+          "minute": 10
+        }
+      ]
     },
     {
       "id": 86,
@@ -2545,10 +2735,41 @@
       "home": "Group J Winner",
       "away": "Group H Runner-up",
       "venue": "Miami Stadium",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
-      "nextMatchId": 95
+      "status": "finished",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "winner": "Group J Winner",
+      "nextMatchId": 95,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Lionel Messi",
+          "minute": 29
+        },
+        {
+          "team": "away",
+          "player": "Bébé Duarte",
+          "minute": 59
+        },
+        {
+          "team": "home",
+          "player": "Lisandro Martínez",
+          "minute": 92
+        },
+        {
+          "team": "away",
+          "player": "Sidny Lopes Cabral",
+          "minute": 103
+        },
+        {
+          "team": "away",
+          "player": "Diney Borges",
+          "minute": 111,
+          "type": "own_goal"
+        }
+      ]
     },
     {
       "id": 87,
@@ -2560,10 +2781,20 @@
       "home": "Group K Winner",
       "away": "Best 3rd (D/E/I/J/L)",
       "venue": "Kansas City Stadium",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
-      "nextMatchId": 96
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "winner": "Group K Winner",
+      "nextMatchId": 96,
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Jhon Arias",
+          "minute": 14
+        }
+      ]
     },
     {
       "id": 88,
@@ -2575,10 +2806,26 @@
       "home": "Group D Runner-up",
       "away": "Group G Runner-up",
       "venue": "Dallas Stadium",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
-      "nextMatchId": 95
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "winner": "Group G Runner-up",
+      "nextMatchId": 95,
+      "scorers": [
+        {
+          "team": "away",
+          "player": "Emam Ashour",
+          "minute": 46
+        },
+        {
+          "team": "home",
+          "player": "Mohamed Hany",
+          "minute": 55,
+          "type": "own_goal"
+        }
+      ]
     },
     {
       "id": 89,
@@ -2590,10 +2837,21 @@
       "home": "Winner 74",
       "away": "Winner 77",
       "venue": "Philadelphia Stadium",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
-      "nextMatchId": 97
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "winner": "Winner 77",
+      "nextMatchId": 97,
+      "scorers": [
+        {
+          "team": "away",
+          "player": "Kylian Mbappé",
+          "minute": 69,
+          "type": "penalty"
+        }
+      ]
     },
     {
       "id": 90,
@@ -2605,10 +2863,30 @@
       "home": "Winner 73",
       "away": "Winner 75",
       "venue": "Houston Stadium",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
-      "nextMatchId": 97
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "winner": "Winner 75",
+      "nextMatchId": 97,
+      "scorers": [
+        {
+          "team": "away",
+          "player": "Azzedine Ounahi",
+          "minute": 50
+        },
+        {
+          "team": "away",
+          "player": "Azzedine Ounahi",
+          "minute": 82
+        },
+        {
+          "team": "away",
+          "player": "Soufiane Rahimi",
+          "minute": "90+8"
+        }
+      ]
     },
     {
       "id": 91,
@@ -2620,10 +2898,31 @@
       "home": "Winner 76",
       "away": "Winner 78",
       "venue": "New York/NJ Stadium",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
-      "nextMatchId": 99
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "winner": "Winner 78",
+      "nextMatchId": 99,
+      "scorers": [
+        {
+          "team": "away",
+          "player": "Erling Haaland",
+          "minute": 79
+        },
+        {
+          "team": "away",
+          "player": "Erling Haaland",
+          "minute": 90
+        },
+        {
+          "team": "home",
+          "player": "Neymar",
+          "minute": "90+10",
+          "type": "penalty"
+        }
+      ]
     },
     {
       "id": 92,
@@ -2635,10 +2934,42 @@
       "home": "Winner 79",
       "away": "Winner 80",
       "venue": "Mexico City Stadium",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
-      "nextMatchId": 99
+      "status": "finished",
+      "score": {
+        "home": 2,
+        "away": 3
+      },
+      "winner": "Winner 80",
+      "nextMatchId": 99,
+      "scorers": [
+        {
+          "team": "away",
+          "player": "Jude Bellingham",
+          "minute": 38
+        },
+        {
+          "team": "away",
+          "player": "Jude Bellingham",
+          "minute": 40
+        },
+        {
+          "team": "home",
+          "player": "Julián Quiñones",
+          "minute": 42
+        },
+        {
+          "team": "away",
+          "player": "Harry Kane",
+          "minute": 60,
+          "type": "penalty"
+        },
+        {
+          "team": "home",
+          "player": "Raúl Jiménez",
+          "minute": 69,
+          "type": "penalty"
+        }
+      ]
     },
     {
       "id": 93,

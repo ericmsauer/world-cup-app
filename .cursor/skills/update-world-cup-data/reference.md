@@ -71,7 +71,7 @@ Knockout placeholders resolve automatically in the app:
 - `Winner N` — winner of match N
 - `Loser N` — loser of semi-final N (third-place match only)
 
-Recording a result for match N updates downstream `Winner N` slots after parse and rebuild.
+Recording a result for match N updates downstream `Winner N` slots after parse + deploy.
 
 ## Optional external feeds
 

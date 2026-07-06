@@ -774,6 +774,7 @@ Match
 	Jun 29, 2026
 	19:00 UTC-6
 	Group F Winner
+	1 - 1
 	Group C Runner-up
 	Estadio Monterrey14
 	76
@@ -787,72 +788,84 @@ Match
 	Jun 30, 2026
 	14:00 UTC-4
 	Group I Winner
+	3 - 0
 	Best 3rd (C/D/F/G/H)
 	New York/NJ Stadium22
 	78
 	Jun 30, 2026
 	10:00 UTC-5
 	Group E Runner-up
+	1 - 2
 	Group I Runner-up
 	Dallas Stadium23
 	79
 	Jun 30, 2026
 	18:00 UTC-6
 	Group A Winner
+	2 - 0
 	Best 3rd (C/E/F/H/I)
 	Mexico City Stadium23
 	80
 	Jul 1, 2026
 	09:00 UTC-4
 	Group L Winner
+	2 - 1
 	Best 3rd (E/H/I/J/K)
 	Atlanta Stadium22
 	81
 	Jul 1, 2026
 	17:00 UTC-7
 	Group D Winner
+	2 - 0
 	Best 3rd (B/E/F/I/J)
 	San Francisco Stadium23
 	82
 	Jul 1, 2026
 	13:00 UTC-7
 	Group G Winner
+	3 - 2
 	Best 3rd (A/E/H/I/J)
 	Seattle Stadium24
 	83
 	Jul 2, 2026
 	16:00 UTC-4
 	Group K Runner-up
+	2 - 1
 	Group L Runner-up
 	Toronto Stadium22
 	84
 	Jul 2, 2026
 	12:00 UTC-7
 	Group H Winner
+	3 - 0
 	Group J Runner-up
 	Los Angeles Stadium22
 	85
 	Jul 2, 2026
 	20:00 UTC-7
 	Group B Winner
+	2 - 0
 	Best 3rd (E/F/G/I/J)
 	BC Place Vancouver24
 	86
 	Jul 3, 2026
 	15:00 UTC-4
 	Group J Winner
+	3 - 2
 	Group H Runner-up
 	Miami Stadium22
 	87
 	Jul 3, 2026
 	18:30 UTC-5
 	Group K Winner
+	1 - 0
 	Best 3rd (D/E/I/J/L)
 	Kansas City Stadium8
 	88
 	Jul 3, 2026
 	11:00 UTC-5
 	Group D Runner-up
+	1 - 1
 	Group G Runner-up
 	Dallas Stadium8
 	Round of 16 (Matches 89 - 96)
@@ -869,24 +882,28 @@ Match
 	Jul 4, 2026
 	17:00 UTC-4
 	Winner 74
+	0 - 1
 	Winner 77
 	Philadelphia Stadium8
 	90
 	Jul 4, 2026
 	12:00 UTC-5
 	Winner 73
+	0 - 3
 	Winner 75
 	Houston Stadium8
 	91
 	Jul 5, 2026
 	16:00 UTC-4
 	Winner 76
+	1 - 2
 	Winner 78
 	New York/NJ Stadium8
 	92
 	Jul 5, 2026
 	18:00 UTC-6
 	Winner 79
+	2 - 3
 	Winner 80
 	Mexico City Stadium8
 	93

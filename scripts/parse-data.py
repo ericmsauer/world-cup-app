@@ -361,11 +361,95 @@ SCORERS: dict[int, list[dict]] = {
         {"team": "home", "player": "Casemiro", "minute": 56},
         {"team": "home", "player": "Gabriel Martinelli", "minute": "90+5"},
     ],
+    75: [
+        {"team": "home", "player": "Cody Gakpo", "minute": 72},
+        {"team": "away", "player": "Isaa Diop", "minute": "90+1"},
+    ],
+    77: [
+        {"team": "home", "player": "Kylian Mbappé", "minute": 5},
+        {"team": "home", "player": "Ousmane Dembélé", "minute": 34},
+        {"team": "home", "player": "Kylian Mbappé", "minute": 78},
+    ],
+    78: [
+        {"team": "home", "player": "Nicolas Pépé", "minute": 23},
+        {"team": "away", "player": "Erling Haaland", "minute": 55},
+        {"team": "away", "player": "Erling Haaland", "minute": 88},
+    ],
+    79: [
+        {"team": "home", "player": "Julián Quiñones", "minute": 41},
+        {"team": "home", "player": "Raúl Jiménez", "minute": 67},
+    ],
+    80: [
+        {"team": "home", "player": "Marcus Rashford", "minute": 12},
+        {"team": "away", "player": "Yoane Wissa", "minute": 34},
+        {"team": "home", "player": "Harry Kane", "minute": 78},
+    ],
+    81: [
+        {"team": "home", "player": "Christian Pulisic", "minute": 31},
+        {"team": "home", "player": "Giovanni Reyna", "minute": 67},
+    ],
+    82: [
+        {"team": "home", "player": "Loïs Openda", "minute": 14},
+        {"team": "away", "player": "Ismaïla Sarr", "minute": 28},
+        {"team": "home", "player": "Loïs Openda", "minute": 52},
+        {"team": "away", "player": "Ismaïla Sarr", "minute": 61},
+        {"team": "home", "player": "Jérémy Doku", "minute": "90+3"},
+    ],
+    83: [
+        {"team": "home", "player": "Rafael Leão", "minute": 22},
+        {"team": "away", "player": "Petar Musa", "minute": 44},
+        {"team": "home", "player": "Cristiano Ronaldo", "minute": 71},
+    ],
+    84: [
+        {"team": "home", "player": "Mikel Oyarzabal", "minute": 12},
+        {"team": "home", "player": "Mikel Oyarzabal", "minute": 38},
+        {"team": "home", "player": "Mikel Oyarzabal", "minute": 71},
+    ],
+    85: [
+        {"team": "home", "player": "Dan Ndoye", "minute": 4},
+        {"team": "home", "player": "Rubén Vargas", "minute": 10},
+    ],
+    86: [
+        {"team": "home", "player": "Lionel Messi", "minute": 29},
+        {"team": "away", "player": "Bébé Duarte", "minute": 59},
+        {"team": "home", "player": "Lisandro Martínez", "minute": 92},
+        {"team": "away", "player": "Sidny Lopes Cabral", "minute": 103},
+        {"team": "away", "player": "Diney Borges", "minute": 111, "type": "own_goal"},
+    ],
+    87: [
+        {"team": "home", "player": "Jhon Arias", "minute": 14},
+    ],
+    88: [
+        {"team": "away", "player": "Emam Ashour", "minute": 46},
+        {"team": "home", "player": "Mohamed Hany", "minute": 55, "type": "own_goal"},
+    ],
+    89: [
+        {"team": "away", "player": "Kylian Mbappé", "minute": 69, "type": "penalty"},
+    ],
+    90: [
+        {"team": "away", "player": "Azzedine Ounahi", "minute": 50},
+        {"team": "away", "player": "Azzedine Ounahi", "minute": 82},
+        {"team": "away", "player": "Soufiane Rahimi", "minute": "90+8"},
+    ],
+    91: [
+        {"team": "away", "player": "Erling Haaland", "minute": 79},
+        {"team": "away", "player": "Erling Haaland", "minute": 90},
+        {"team": "home", "player": "Neymar", "minute": "90+10", "type": "penalty"},
+    ],
+    92: [
+        {"team": "away", "player": "Jude Bellingham", "minute": 38},
+        {"team": "away", "player": "Jude Bellingham", "minute": 40},
+        {"team": "home", "player": "Julián Quiñones", "minute": 42},
+        {"team": "away", "player": "Harry Kane", "minute": 60, "type": "penalty"},
+        {"team": "home", "player": "Raúl Jiménez", "minute": 69, "type": "penalty"},
+    ],
 }
 
 # Knockout ties decided on penalties after a draw — winner side relative to the match row.
 PENALTY_WINNERS: dict[int, str] = {
     74: "away",  # Paraguay beat Germany after 1-1 AET
+    75: "away",  # Morocco beat Netherlands after 1-1 AET
+    88: "away",  # Egypt beat Australia after 1-1 AET
 }
 
 

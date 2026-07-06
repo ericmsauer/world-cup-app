@@ -1,15 +1,17 @@
 ---
 name: update-world-cup-data
 description: >-
-  Refresh world-cup-app match data after games finish: edit the source text file,
-  regenerate matches.json, verify, commit, and push. Use when the user asks to
-  update World Cup scores, results, standings, bracket data, pull new match data,
-  or sync the site after a matchday.
+  Refresh world-cup-site match data after games finish: edit the source text file,
+  regenerate matches.json, verify, commit, and push to deploy. Use when the user
+  asks to update World Cup scores, results, standings, bracket data, pull new
+  match data, or sync the site after a matchday.
 ---
 
 # Update World Cup Data
 
-Repo: **`ericmsauer/world-cup-app`** — run all commands from the repo root.
+Repo: **`Maerica-server/world-cup-site`** (local path often `world-cup-site/` in cursor-workspace).
+
+Live site: **https://world-cup.ma3rica.com** — push to `main` triggers CI deploy.
 
 ## Data flow
 
@@ -17,8 +19,8 @@ Repo: **`ericmsauer/world-cup-app`** — run all commands from the repo root.
 data/2026 World Cup Data Collection.txt   ← edit (source of truth)
         ↓  npm run parse-data
 data/matches.json                         ← generated; commit with source
-        ↓  npm run build (or CI)
-dist/                                     ← static site output
+        ↓  Vite build (CI)
+world-cup-site container on dell1 :8084
 ```
 
 Do **not** hand-edit `matches.json` only — always regenerate from the text file.
@@ -34,7 +36,7 @@ Copy and track progress:
 - [ ] 4. Verify parser output (104 matches, finished count)
 - [ ] 5. npm run build (optional local smoke test)
 - [ ] 6. Commit source + matches.json; push main
-- [ ] 7. Confirm GitHub Actions CI succeeded
+- [ ] 7. Confirm GitHub Actions deploy succeeded
 ```
 
 ### Step 1 — Find match numbers
@@ -102,9 +104,10 @@ Spot-check in JSON or locally (`npm run dev`):
 - Updated matches have `"status": "finished"` and `"score": { "home", "away" }`.
 - `"winner"` is set for finished matches.
 - Group standings / bracket resolution update automatically from scores.
-- Best 3rd Round of 32 slots resolve once enough group-stage results exist (`python scripts/verify-third-place.py` to inspect).
 
-### Step 5 — Commit and push
+### Step 5 — Commit and deploy
+
+In **`world-cup-site`** repo (not cursor-workspace root):
 
 ```bash
 git add "data/2026 World Cup Data Collection.txt" data/matches.json
@@ -113,11 +116,11 @@ git commit -m "Update World Cup results through match N."
 git push origin main
 ```
 
-Watch CI:
+Watch deploy:
 
 ```bash
-gh run list --repo ericmsauer/world-cup-app --limit 1
-gh run watch --repo ericmsauer/world-cup-app
+gh run list --repo Maerica-server/world-cup-site --limit 1
+gh run watch --repo Maerica-server/world-cup-site
 ```
 
 ## Ask first
