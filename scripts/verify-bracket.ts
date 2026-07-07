@@ -13,7 +13,10 @@ const expectations: Record<number, [string, string]> = {
   90: ["Canada", "Morocco"],
   91: ["Brazil", "Norway"],
   92: ["Mexico", "England"],
+  93: ["Portugal", "Spain"],
+  94: ["USA", "Belgium"],
   97: ["France", "Morocco"],
+  98: ["Spain", "Belgium"],
   99: ["Norway", "England"],
 };
 

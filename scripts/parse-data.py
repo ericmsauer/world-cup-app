@@ -443,6 +443,16 @@ SCORERS: dict[int, list[dict]] = {
         {"team": "away", "player": "Harry Kane", "minute": 60, "type": "penalty"},
         {"team": "home", "player": "Raúl Jiménez", "minute": 69, "type": "penalty"},
     ],
+    93: [
+        {"team": "away", "player": "Mikel Merino", "minute": "90+1"},
+    ],
+    94: [
+        {"team": "away", "player": "Charles De Ketelaere", "minute": 9},
+        {"team": "home", "player": "Malik Tillman", "minute": 31},
+        {"team": "away", "player": "Charles De Ketelaere", "minute": 33},
+        {"team": "away", "player": "Hans Vanaken", "minute": 57},
+        {"team": "away", "player": "Romelu Lukaku", "minute": "90+3"},
+    ],
 }
 
 # Knockout ties decided on penalties after a draw — winner side relative to the match row.

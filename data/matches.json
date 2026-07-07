@@ -2981,10 +2981,20 @@
       "home": "Winner 83",
       "away": "Winner 84",
       "venue": "Dallas Stadium",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
-      "nextMatchId": 98
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "winner": "Winner 84",
+      "nextMatchId": 98,
+      "scorers": [
+        {
+          "team": "away",
+          "player": "Mikel Merino",
+          "minute": "90+1"
+        }
+      ]
     },
     {
       "id": 94,
@@ -2996,10 +3006,40 @@
       "home": "Winner 81",
       "away": "Winner 82",
       "venue": "Seattle Stadium",
-      "status": "scheduled",
-      "score": null,
-      "winner": null,
-      "nextMatchId": 98
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 4
+      },
+      "winner": "Winner 82",
+      "nextMatchId": 98,
+      "scorers": [
+        {
+          "team": "away",
+          "player": "Charles De Ketelaere",
+          "minute": 9
+        },
+        {
+          "team": "home",
+          "player": "Malik Tillman",
+          "minute": 31
+        },
+        {
+          "team": "away",
+          "player": "Charles De Ketelaere",
+          "minute": 33
+        },
+        {
+          "team": "away",
+          "player": "Hans Vanaken",
+          "minute": 57
+        },
+        {
+          "team": "away",
+          "player": "Romelu Lukaku",
+          "minute": "90+3"
+        }
+      ]
     },
     {
       "id": 95,

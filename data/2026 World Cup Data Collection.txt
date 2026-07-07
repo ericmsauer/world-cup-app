@@ -910,12 +910,14 @@ Match
 	Jul 6, 2026
 	14:00 UTC-5
 	Winner 83
+	0 - 1
 	Winner 84
 	Dallas Stadium8
 	94
 	Jul 6, 2026
 	17:00 UTC-7
 	Winner 81
+	1 - 4
 	Winner 82
 	Seattle Stadium8
 	95
